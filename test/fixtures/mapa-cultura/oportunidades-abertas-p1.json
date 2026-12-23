@@ -1,0 +1,2546 @@
+[
+ {
+  "id": 13708,
+  "name": "ENCENA ARAQUARI - EDITAL DE SELEÇÃO DE ESPETÁCULOS",
+  "shortDescription": "O projeto Encena Araquari lançou, nesta sexta-feira (18), o Edital de Chamamento Público nº 01/2027, destinado à seleção de 11 propostas artísticas com protagonismo negro e indígena. A iniciativa busca ampliar a diversidade de linguagens artísticas e fortalecer a presença de artistas, grupos, companhias e coletivos negros e indígenas na programação cultural de Araquari, em Santa Catarina.\n",
+  "registrationFrom": {
+   "date": "2026-12-21 14:28:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2026-12-23 14:28:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-12-21 14:30:22.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-12-21 14:55:32.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 222726,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 213554,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": false,
+  "files": {
+   "downloads": [
+    {
+     "id": 11467256,
+     "name": "edital-do-atelier-direto-a-voce-2027.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/13398/edital-do-atelier-direto-a-voce-2027.pdf",
+     "createTimestamp": {
+      "date": "2026-11-24 11:33:34.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Edital Do Atelier Direto a Você 2027",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13702,
+  "name": "VII MOSTRA DE PRESÉPIOS NATALINOS EM CERÂMICA",
+  "shortDescription": "A VII oficina  e Mostra  de Presépios Natalinos  em Cerâmica   acontecerá no Período de  30  de Novembro de  2026  até  06  de Janeiro  de 2027.  Tanto a  Oficina  quanto a  Mostra é Aberta  ao público em geral de  forma  gratuita.  a oficina  ocorre no período das  14h  as 18h, e  a Mostra  das 08h as 18h  de  segunda a sexta Feira no Centro Cultural João Fona.",
+  "registrationFrom": {
+   "date": "2026-12-20 17:43:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-12-20 17:51:37.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-12-20 18:20:31.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 32892,
+   "name": "CENTRO CULTURAL JOÃO FONA",
+   "@entityType": "space"
+  },
+  "owner": {
+   "id": 252900,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 11158061,
+     "name": "decreto-10676-2017-campo-alegre-sc.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/10693/decreto-10676-2017-campo-alegre-sc.pdf",
+     "createTimestamp": {
+      "date": "2026-08-19 10:49:50.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "DECRETO MUNICIPAL",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13655,
+  "name": "Curso de Criação de Jovens Climáticos",
+  "shortDescription": "Nome do projeto: Lideranças Jovens para Auxiliar no Combate ao Desmatamento Local — SISIM\n\nCaptação de recursos para projeto cultural de criação de Lideranças Jovens para Auxiliar no Combate ao Desmatamento Local.\n\nO projeto, da SISIM — Setorial de Infraestrutura, Segurança, Inclusão Social, Sustentabilidade, Empregabilidade e Meio Ambiente —, forma lideranças jovens para cuidar e proteger a Mata ",
+  "registrationFrom": {
+   "date": "2026-12-16 00:02:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-12-16 00:06:42.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-12-16 00:45:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 58995751,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 58995751,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13620,
+  "name": "Captação de recursos para projetos culturais",
+  "shortDescription": "Você sabia que somente neste ano de 2026, a economia criativa movimentou mais de R$ 3 bilhões impactando a economia nacional, e a vida de muitos trabalhadores da cultura. \n\nE não para por aí, ano que vem tem mais. ",
+  "registrationFrom": {
+   "date": "2026-12-12 14:06:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-02-14 14:06:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-12-12 14:08:14.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-12-12 14:15:34.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 11709341,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 11709341,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13553,
+  "name": "Apoio Prático para Elaboração e Gestão de Projetos Culturais",
+  "shortDescription": "Você que é artista, educador, trabalha com cultura e projetos sociais, o que você sente que precisa aprender sobre captação, elaboração e gestão de projetos? \n\nVocê sabia que somente neste ano de 2026, a economia criativa movimentou mais de R$ 3 bilhões impactando a economia nacional, e a vida de muitos trabalhadores da cultura. \n\nE não para por aí, ano que vem tem mais. ",
+  "registrationFrom": {
+   "date": "2026-12-08 13:35:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-02-10 13:35:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-12-08 13:37:41.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-12-08 13:48:50.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 11709341,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 11709341,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13439,
+  "name": "Minicurso Elaboração e Gestão de Projetos Culturais",
+  "shortDescription": "Você trabalha com Cultura ou projetos sociais e gostaria de aprender mais sobre as Leis de Incentivo, e fomento direto para captação de recursos? Então, gostaria de te convidar para colaborar com a pesquisa que estou iniciando para a criação de um minicurso online. \n\n",
+  "registrationFrom": {
+   "date": "2026-11-27 15:04:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2026-12-29 15:04:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-11-27 15:06:31.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-11-27 15:13:37.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 11709341,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 11709341,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13429,
+  "name": "EDITAL 07/2026 - FUNDO MUNICIPAL DE CULTURA SÃO ROQUE 2026",
+  "shortDescription": "EDITAL DE CHAMAMENTO  PÚBLICO N°07-2026 - SELEÇÃO DE PROJETOS PARA FIRMAR TERMO DE EXECUÇÃO CULTURAL COM RECURSOS DO FUNDO MUNICIPAL DE CULTURA EM SÃO ROQUE/SP",
+  "registrationFrom": {
+   "date": "2026-11-30 10:40:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-01-13 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-11-27 10:38:39.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-11-30 10:40:53.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "Coletivo"
+  ],
+  "ownerEntity": {
+   "id": 15176916,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15176916,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "370000",
+  "files": [],
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13412,
+  "name": "Chamada Aberta para Edição jan-mar 2027 da Revista te vejo nas entrelinhas",
+  "shortDescription": "Esta Chamada é Dirigida a Pessoas com 18 anos ou Mais.\nAtenção Artista Independente, principalmente de Literatura, Música e Cinema! Estão abertas as submissões para a nossa próxima edição [janeiro/março de 2027], que será lançada em 24 de janeiro com o TEMA: experiências extra-sensoriais",
+  "registrationFrom": {
+   "date": "2026-11-24 19:47:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2026-12-24 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-11-24 19:51:32.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-11-24 20:02:11.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "MEI"
+  ],
+  "ownerEntity": {
+   "id": 53411791,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 53411791,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13398,
+  "name": "Do Atelier Direto a Você — Edital 2027",
+  "shortDescription": "O Parque Global Cultural selecionará um artista visual em início de carreira para realizar sua primeira exposição individual em 2027. O projeto Do Atelier Direto a Você oferece R$ 30 mil para a produção de obras, orientação técnica e estrutura para a realização da mostra. As inscrições são gratuitas e seguem até 30 de janeiro de 2027.",
+  "registrationFrom": {
+   "date": "2026-11-18 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-01-30 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-11-24 11:27:50.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-11-24 11:37:29.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 57165530,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 57162839,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": {
+   "downloads": [
+    {
+     "id": 11376579,
+     "name": "guia-do-universo-ficcional-a-republica-das-concessoes-2026.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/12927/guia-do-universo-ficcional-a-republica-das-concessoes-2026.pdf",
+     "createTimestamp": {
+      "date": "2026-10-26 00:27:01.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Guia do Universo Ficcional",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13388,
+  "name": "Edital de Seleção Agentes de Cultura Afro-Brasileira (Agentes Palmarinos)",
+  "shortDescription": "O Edital de Seleção de Agentes de Cultura Afro-brasileira (Agentes Palmarinos) é uma iniciativa do Ministério da Cultura, executada em parceria com a Fundação Casa de Rui Barbosa, com apoio institucional da Fundação Cultural Palmares, que busca fortalecer as culturas afro-brasileiras por meio de atividades de pesquisa participante, formação, mobilização cultural e comunitária nos territórios.",
+  "registrationFrom": {
+   "date": "2026-12-15 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-01-08 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-11-23 12:15:55.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-12-14 22:33:33.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física"
+  ],
+  "ownerEntity": {
+   "id": 5996,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 58637692,
+   "type": {
+    "id": 2,
+    "name": "Coletivo"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": false,
+  "totalResource": null,
+  "files": [],
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13363,
+  "name": "Material de Apoio para Captação de Recursos e editais culturais",
+  "shortDescription": "Um kit completo para iniciar a captação de recursos para o seu projeto. Receba dicas de como elaborar um projeto cultural de qualidade, modelos de estrutura e planilhas e ainda uma lista completa com as principais plataformas de acesso para pesquisa e captação de editais. ",
+  "registrationFrom": {
+   "date": "2026-11-20 09:19:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-02-28 09:19:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-11-20 09:21:55.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-11-20 09:34:11.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Pessoa Jurídica",
+   "Coletivo"
+  ],
+  "ownerEntity": {
+   "id": 11709341,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 11709341,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13300,
+  "name": "Conexão Manguear",
+  "shortDescription": "Curso online, assíncrono, com carga horária de 30 horas, composto por videoaulas organizadas em quatro módulos:\n\nManguezais e serviços ecossistêmicos;\n\nManguezais e cultura;\n\nManguezais e direito;\n\nManguezais e educação.\n\nInvestimento: R$ 90,00, com pagamento via PIX ou cartão.",
+  "registrationFrom": {
+   "date": "2026-11-19 12:03:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-11-19 12:03:31.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-11-19 12:07:31.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 210771,
+   "name": "Curso Conexão Manguear",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 13883995,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13282,
+  "name": "Unificar o hip-hop no brasil",
+  "shortDescription": "🚨 ATENÇÃO, FAMÍLIA DA CULTURA!\n\nSe liga no movimento: vamos parar de só postar e começar a fortalecer de verdade! 👊🏾\n\nManda o @ do teu coletivo, segue os parceiros, deixa aquele comentário e compartilha o trampo da galera. Às vezes, um simples repost ajuda um corre a chegar onde sozinho não chegaria.\n\nQuem vive cultura sabe: ninguém cresce sozinho! 🔥\n\nBora fazer nossas redes girar, fortalecer ",
+  "registrationFrom": {
+   "date": "2026-11-19 07:56:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-11-19 08:01:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-11-19 08:05:32.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 40670,
+   "name": "Associação dos Rimadores",
+   "@entityType": "space"
+  },
+  "owner": {
+   "id": 262804,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13155,
+  "name": "Antologia O Tradicional Tarô de Waite, 2027",
+  "shortDescription": "Estão abertas as inscrições para a Antologia te vejo nas entrelinhas, 2027\nAtenção: este edital é estritamente para pessoas com 18 anos ou\nmais.",
+  "registrationFrom": {
+   "date": "2026-11-25 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2026-12-31 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-11-07 21:17:26.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-11-24 20:03:42.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "MEI"
+  ],
+  "ownerEntity": {
+   "id": 53411791,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 53411791,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 13029,
+  "name": "Gonzaguinha Filho",
+  "shortDescription": "> Natural de Contagem, Minas Gerais, Gonzaguinha Filho, cantor e compositor, nascido em 1981, filho do cantor e compositor pernambucano Gonzaguinha do Baião, forrozeiro e artista conhecido nacionalmente. Com 42 anos de carreira, Gonzaguinha Filho é sucesso no Brasil.",
+  "registrationFrom": {
+   "date": "2026-10-29 14:02:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-10-29 14:04:35.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-10-31 02:28:47.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 52377240,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 52377240,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 12927,
+  "name": "A República das Concessões — Convite a autores",
+  "shortDescription": "Convite a escritores experientes e iniciantes para criar histórias no universo de A República das Concessões, uma distopia em que a liberdade é cedida aos poucos em troca de segurança e conforto. Com personagens e conflitos próprios, os participantes poderão explorar as regras desse sistema, suas contradições e as possibilidades de resistência.",
+  "registrationFrom": {
+   "date": "2026-10-16 23:22:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-01-16 23:22:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-10-25 23:58:04.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-10-26 00:27:12.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "Coletivo"
+  ],
+  "ownerEntity": {
+   "id": 13498062,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 12868324,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "0",
+  "files": {
+   "downloads": [
+    {
+     "id": 11280968,
+     "name": "museu-das-secas-noite.jpeg",
+     "mimeType": "image/jpeg",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/11901/museu-das-secas-noite.jpeg",
+     "createTimestamp": {
+      "date": "2026-09-21 14:32:54.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Museu das Secas como Polo Cultural da cidade",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 12924,
+  "name": "Quadrilha Junina Vlá",
+  "shortDescription": "Grupo de Dança e Quadrilha Junina Vlá é um movimento cultural fundado  na tradição, na arte e no compromisso social. O grupo utiliza a dança e os festejos juninos como ferramentas de transformação coletiva e inclusão. ",
+  "registrationFrom": {
+   "date": "2026-10-23 18:09:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-10-23 18:11:06.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-10-23 18:15:54.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 210676,
+   "name": "Quadrilha Junina Vlá",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 51664446,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 12432,
+  "name": "Art Digital",
+  "shortDescription": " Arte digital, Mídia social, personalizados.",
+  "registrationFrom": {
+   "date": "2026-10-07 10:17:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2028-01-01 10:17:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-10-07 10:17:47.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-10-07 10:25:57.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 39176880,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 39176880,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 11901,
+  "name": "https://www.change.org/AcudeCedroVivo",
+  "shortDescription": "Abaixo assinado criado na plataforma Change.org para mobilização pela preservação do patrimônio do açude do Cedro em Quixadá CE. A iniciativa buscar alcançar 10 mil assinaturas para abrir procedimentos legais para resolver a situação de abandono e degradação do patrimônio, tombado pelo IPhan e sobre responsabilidade do Dnosc e da Universidade Federal do Ceará.",
+  "registrationFrom": {
+   "date": "2026-09-21 14:11:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-09-21 14:14:07.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-09-21 14:39:08.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 45048872,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 45048872,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 11280949,
+     "name": "parque-ecologico-cedro-3.png",
+     "mimeType": "image/png",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/11901/parque-ecologico-cedro-3.png",
+     "createTimestamp": {
+      "date": "2026-09-21 14:30:26.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Proposta do Parque Ecológico de açude do cedro",
+     "transformations": null
+    },
+    {
+     "id": 10961418,
+     "name": "vid-20260616-wa0069.mp4",
+     "mimeType": "video/mp4",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/10169/vid-20260616-wa0069.mp4",
+     "createTimestamp": {
+      "date": "2026-07-15 23:13:23.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Grupo Jeitinho Manhoso ",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 11795,
+  "name": "Narrativas em Rede: Colabore com o Cerzi Brasil",
+  "shortDescription": "CHAMADA ABERTA: REDAÇÃO COLABORATIVA",
+  "registrationFrom": {
+   "date": "2026-09-17 21:29:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-09-17 21:31:17.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-10-10 02:29:10.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 10710,
+   "name": "CERZI - Círculo de Expressões Artísticas e Zelo Intercultural",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 222119,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 11397,
+  "name": "Você é Uma Marca - Deixe de ser um artista invisível",
+  "shortDescription": "Como empresários e gravadoras transformam artistas desconhecidos em grandes marcas? O talento é apenas o ponto de partida; o verdadeiro jogo é o posicionamento. Existe uma engenharia exata por trás do sucesso que a maioria não vê. Descubra os bastidores de quem sabe embalar a arte e criar negócios altamente rentáveis.\n",
+  "registrationFrom": {
+   "date": "2026-09-05 12:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-09-05 11:30:43.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-09-05 11:58:52.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 43442091,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 224807,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "totalResource": "97",
+  "files": [],
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 11395,
+  "name": "Acelerador de Astros",
+  "shortDescription": "O talento isolado não garante seu sucesso. Diariamente, artistas medianos dominam o mercado porque entenderam uma regra inegável: o dinheiro segue quem gera demanda. O ACELERADOR DE ASTROS e o Método Star System existem para virar esse jogo, antecipando anos de crescimento para sua marca. A matemática é simples: talento sem estratégia é frustração; talento com posicionamento é carreira.",
+  "registrationFrom": {
+   "date": "2026-09-05 11:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-09-04 22:42:12.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-09-05 00:02:57.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 43442091,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 224807,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "totalResource": "97",
+  "files": [],
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 10693,
+  "name": "OPORTUNIDADE DE LOCAÇÃO DE ESPAÇO PÚBLICO",
+  "shortDescription": "Espaço Cultural Profª. Sirley Maria Neumann Johanson disponível para autorização de uso por terceiros para realização de eventos culturais diversos, com valores acessíveis. Uma oportunidade para artistas, produtores e iniciativas culturais ocuparem e movimentarem este importante espaço de cultura de Campo Alegre.",
+  "registrationFrom": {
+   "date": "2026-08-19 10:03:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-08-19 10:40:45.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-08-19 11:08:07.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 103515,
+   "name": "Espaço Cultural Sirley Maria Neumann Johanson",
+   "@entityType": "space"
+  },
+  "owner": {
+   "id": 8964071,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10663926,
+     "name": "edital-incubadora-de-projetos.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6852/edital-incubadora-de-projetos.pdf",
+     "createTimestamp": {
+      "date": "2026-02-06 18:33:27.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "CHAMADA ABERTA Nº 01/2026 — PROGRAMA INCUBADORA DE PROJETOS CULTURAIS — MARGEM HUB",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 10636,
+  "name": "1ª EXPO 12 SONHOS FIGO & PASSAS PRODUÇÕES",
+  "shortDescription": "Marco histórico celebra, simultaneamente, o\naniversário duplo e a fusão oficial entre a Figos & Passas Produções e a Companhia de Teatro Dezessete. A união coroa trajetórias de mais de duas décadas de dedicação ao fomento, à formação e à inovação nos ecossistemas da cultura, das artes e dos esportes. A sinergia corporativa visa potencializar ações e objetivos com o precípuo de desenvolver o setor.",
+  "registrationFrom": {
+   "date": "2027-02-22 07:08:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-08-22 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-08-17 23:09:50.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-12-23 06:22:33.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física"
+  ],
+  "ownerEntity": {
+   "id": 42124439,
+   "name": "FIGOS & PASSAS PRODUÇÕES ARTÍSTICAS E PUBLICITÁRIAS LTDA",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 42124439,
+   "type": {
+    "id": 2,
+    "name": "Coletivo"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "totalResource": "10838.3",
+  "files": [],
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 10205,
+  "name": "JUNINA DA PRAÇA",
+  "shortDescription": "A Quadrilha Junina Pé de Jaca levou alegria, tradição e cultura à Praça Padre Matheus, em Santo Antônio de Jesus, com uma apresentação que encantou o público. O espetáculo reuniu famílias e visitantes, valorizando as tradições juninas, fortalecendo a cultura popular e promovendo integração, identidade cultural e ocupação dos espaços públicos por meio da arte.",
+  "registrationFrom": {
+   "date": "2026-05-19 00:01:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-07-19 17:56:50.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-07-19 18:05:37.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 22727,
+   "name": "JUNINA NA PRAÇA",
+   "@entityType": "event"
+  },
+  "owner": {
+   "id": 295940,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 10169,
+  "name": "Grupo Jeitinho Manhoso \" Samba, Pagode\"",
+  "shortDescription": "Grupo de samba e pagode ",
+  "registrationFrom": {
+   "date": "2026-07-15 22:58:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-07-15 23:00:17.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-07-15 23:17:33.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 37640680,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 37640680,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10795469,
+     "name": "screenshot-2026-05-05-20-21-58-341-com-instagram-android-edit.jpg",
+     "mimeType": "image/jpeg",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/8251/screenshot-2026-05-05-20-21-58-341-com-instagram-android-edit.jpg",
+     "createTimestamp": {
+      "date": "2026-05-05 20:20:42.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Rap nas escolas - Palmital ",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 9333,
+  "name": "Centro de artes integradas Estrelinhas do cerrado ",
+  "shortDescription": "O projeto `Centro de Artes Integradas Estrelinhas do Cerrado` promove a cidadania em Caldas Novas/GO através da formação artística gratuita para 60\r\ncrianças e adolescentes em situação de vulnerabilidade. Com foco em periferias e inclusão real de PCDs, estruturamos uma Banda Marcial e Corpo\r\nCoreográfico com oficinas de percussão e artes cênicas. A proposta prevê 8 apresentações mensais.",
+  "registrationFrom": {
+   "date": "2026-08-01 13:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-08-01 18:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-06-09 00:19:42.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-06-09 00:52:48.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 210271,
+   "name": "Centro de artes integradas Estrelinhas do cerrado ",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 15690577,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 8875,
+  "name": "Cinema em todos cantos ",
+  "shortDescription": "Levar cinema e cultura aos cantos mais remotos possíveis ",
+  "registrationFrom": {
+   "date": "2026-03-31 08:12:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-05-22 22:11:12.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-05-22 22:20:03.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 32113405,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 32113405,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 8813,
+  "name": "ÁREA 19 | Rock Fest",
+  "shortDescription": "Festival de música independente sediado na Região Metropolitana de Campinas/SP (RMC), criado para valorizar e difundir a produção autoral da região. O ÁREA 19 | Rock Fest fomenta a cadeia produtiva da música independente e a economia criativa local, promovendo a integração entre diferentes vertentes do rock e adotando modelos de ingressos colaborativos em prol da sustentabilidade artística.",
+  "registrationFrom": {
+   "date": "2026-05-21 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-05-21 04:11:03.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-05-21 04:38:45.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Jurídica",
+   "Coletivo"
+  ],
+  "ownerEntity": {
+   "id": 22366,
+   "name": "ÁREA 19 | Rock Fest - Vol. 1",
+   "@entityType": "event"
+  },
+  "owner": {
+   "id": 16760108,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 8405,
+  "name": " RAP FUNK NA PRAÇA ",
+  "shortDescription": "Na luta pelo o movimento.",
+  "registrationFrom": {
+   "date": "2026-05-10 10:31:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-05-09 10:27:49.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-05-09 10:52:53.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 22296,
+   "name": "FunknaPraça",
+   "@entityType": "event"
+  },
+  "owner": {
+   "id": 30960111,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 8365,
+  "name": "Batalha de rima do jacaré",
+  "shortDescription": "Batalha de rima na lagoa grande em Feira de Santana.",
+  "registrationFrom": {
+   "date": "2026-05-30 19:34:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-05-07 18:14:54.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-05-07 19:32:39.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 30846737,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 30846737,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 8251,
+  "name": "Batalha de Rimas de Palmital SP - Batalha da Pista",
+  "shortDescription": "A batalha da pista, é a única e oficial oficina de rimas e slam presentes na cidade de Palmital no interior de São Paulo, desde 2018 o coletivo pauta em integrar jovens em situações de risco, apresentando a eles a cultura Hip-hop e suas heranças simbólicas ",
+  "registrationFrom": {
+   "date": "2026-05-09 17:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-05-05 20:08:50.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-05-05 20:23:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 30730731,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 30730731,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10704868,
+     "name": "apresentacao-comercial-cibele-marchesi-1.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6995/apresentacao-comercial-cibele-marchesi-1.pdf",
+     "createTimestamp": {
+      "date": "2026-03-09 17:13:20.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Apresentação Comercial ",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 8230,
+  "name": "Oficina de Atores Macleyves Métodos ",
+  "shortDescription": "Oficina Livre de Formação de Atores, em modo contínuo de formação ou reciclagem. Prática de técnicas primitivas, biomecânicas, sensoriais e modernas para prática de cenas e formação integral do ator para palco e vídeo.",
+  "registrationFrom": {
+   "date": "2026-01-05 07:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-05-05 05:03:16.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-05-05 05:23:46.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 30663849,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 30663849,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 7168,
+  "name": "Grito dos sacerdotes",
+  "shortDescription": "Todos os anos no dia 07 de setembro. \nTem o grito dos sacerdotes no CENFORPE",
+  "registrationFrom": {
+   "date": "2026-09-07 14:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-03-27 22:09:35.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-03-27 22:15:38.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 28370812,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 28370812,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 7135,
+  "name": "BORA FAZER TEATRO?",
+  "shortDescription": "O Curso Livre de Teatro\nSob o princípio de que a arte é agente de transformação, assumimos como missão utilizar a arte cênica e o fazer teatral como caminhos para o autoconhecimento e o desenvolvimento humano.",
+  "registrationFrom": {
+   "date": "2026-03-26 18:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-03-25 14:55:16.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-03-25 19:46:47.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 8999377,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 207662,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 7042,
+  "name": "Reconheça sua Chance! Oportunidades e Tendências de Negócios",
+  "shortDescription": "A palestra não é apenas uma narrativa de superação.\nÉ um manifesto estratégico construído na prática. Entre colapsos e reconstruções entre ambientes públicos e mercado privado, uma decisão permaneceu constante: Caminhar.",
+  "registrationFrom": {
+   "date": "2026-03-15 20:37:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-03-14 13:36:12.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-04-27 10:52:16.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 27334967,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 27334967,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "totalResource": "1000",
+  "files": [],
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 7029,
+  "name": "Aulas de Artesanato Urbano",
+  "shortDescription": "Ensinar sobre o artesanato urbano",
+  "registrationFrom": {
+   "date": "2026-05-01 16:09:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2028-12-01 16:10:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-03-11 17:05:40.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-03-11 17:11:48.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 27199276,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 27199276,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6995,
+  "name": "Por que as pessoas pensam e reagem tão diferente?",
+  "shortDescription": "Sou  Analista Comportamental e Pós Graduada em Neurociência e Desenvolvimento Humano, Practitioner em Eneagrama, Analista Comportamental Disc. ",
+  "registrationFrom": {
+   "date": "2026-03-09 17:30:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-03-09 16:57:30.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-03-09 17:24:37.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 27021513,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 27021513,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": false,
+  "files": {
+   "downloads": [
+    {
+     "id": 10666766,
+     "name": "teste-teste-1.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6876/teste-teste-1.pdf",
+     "createTimestamp": {
+      "date": "2026-02-09 16:14:51.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "edital teste ",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6889,
+  "name": "Projeto reúne escritores no Sertão de Alagoas",
+  "shortDescription": "Participação no programa AL1, apresentando o Encontro de Escritores e convidando a população para participar. ",
+  "registrationFrom": {
+   "date": "2026-03-12 08:38:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-02-11 08:31:31.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-02-11 08:39:05.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 20877,
+   "name": "Encontro de Escritores e Leitores ",
+   "@entityType": "event"
+  },
+  "owner": {
+   "id": 11974067,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6876,
+  "name": "TESTE EDITAL COM PARECERISTA",
+  "shortDescription": "edital de teste, não coloque nada aqui.",
+  "registrationFrom": {
+   "date": "2026-02-09 22:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-02-09 16:01:33.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-02-11 12:01:24.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 23278486,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 23278486,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "20000",
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10666496,
+     "name": "teste-teste-1.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6873/teste-teste-1.pdf",
+     "createTimestamp": {
+      "date": "2026-02-09 13:50:24.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "texto qualquer edital 0026",
+     "transformations": null
+    }
+   ]
+  },
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6873,
+  "name": "TESTE EDITAL 0026",
+  "shortDescription": "Teste teste teste quando quando teste teste.",
+  "registrationFrom": {
+   "date": "2026-02-09 14:15:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-02-09 13:36:05.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-02-09 15:58:22.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 23278486,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 23278486,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "100000",
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10644166,
+     "name": "curriculo-lattes-2025-hlbr.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6806/curriculo-lattes-2025-hlbr.pdf",
+     "createTimestamp": {
+      "date": "2026-01-30 16:15:37.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Currriculo Lattes",
+     "transformations": null
+    }
+   ]
+  },
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6842,
+  "name": "Guia Prático de Projetos Culturais – Aldir Blanc | PNAB (Edição 2026)",
+  "shortDescription": "📢 Você tem uma boa ideia cultural, mas o projeto nunca passa?\nTalvez o problema não seja a ideia, mas a forma como ela está escrita.",
+  "registrationFrom": {
+   "date": "2026-02-06 06:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-02-06 12:54:38.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-02-07 00:50:44.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 12868324,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 12868324,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6852,
+  "name": "PROGRAMA INCUBADORA DE PROJETOS CULTURAIS — MARGEM HUB — CHAMADA ABERTA Nº 01/2026",
+  "shortDescription": "MARGEM HUB, inscrita no CNPJ nº 51.833.264/0001-67, com sede na cidade de Natal/RN, torna público o presente Edital de Chamamento Público, que estabelece normas, condições e procedimentos para a seleção de propostas destinadas ao Programa Incubadora de Projetos Culturais, a serem desenvolvidas em parceria institucional com o Margem Hub, nos termos e condições abaixo descritos.",
+  "registrationFrom": {
+   "date": "2026-02-05 17:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-02-05 17:59:21.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-02-06 18:42:45.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 17923,
+   "name": "Margem Hub - Espaço de Cultura Visual",
+   "@entityType": "space"
+  },
+  "owner": {
+   "id": 76017,
+   "type": {
+    "id": 2,
+    "name": "Coletivo"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10663926,
+     "name": "edital-incubadora-de-projetos.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6852/edital-incubadora-de-projetos.pdf",
+     "createTimestamp": {
+      "date": "2026-02-06 18:33:27.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "CHAMADA ABERTA Nº 01/2026 — PROGRAMA INCUBADORA DE PROJETOS CULTURAIS — MARGEM HUB",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6831,
+  "name": "Mapeamento do Hip Hop Alto Tietê",
+  "shortDescription": "A Rede Hip Hop Alto Tietê – SP abre chamada pública para o mapeamento da Cultura Hip Hop na região do Alto Tietê, com o objetivo de identificar, organizar e dar visibilidade a artistas, coletivos, educadores, produtores, espaços, projetos e eventos ligados à cultura Hip Hop.\n\nO mapeamento busca fortalecer a articulação regional, ampliar o acesso a oportunidades culturais e subsidiar ações, projeto",
+  "registrationFrom": {
+   "date": "2026-02-04 10:06:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2076-02-04 04:07:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-02-04 10:02:23.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-02-04 10:32:19.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 24078413,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 266292,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6806,
+  "name": "Arte-educador(a) com atuação em contação de histórias e educação antirracista",
+  "shortDescription": "Doutor em Educação (UFRN, 2025) com tese sobre Pedagogia Sankofa antirracista; Mestre em Estudos Étnicos e Africanos (UFBA, 2022) em teatros negros; autor de \"Akin e o Pássaro Sankofa\" (2024) e \"Pedagogia Sankofa\"; experiência em \"Memórias do Recôncavo\" (UNEB, 2017-2018) e Programa Manuel Querino (2024-2025), com foco em oralidade afro-baiana.",
+  "registrationFrom": {
+   "date": "2026-01-01 16:30:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2026-12-31 16:24:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-01-30 16:12:51.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-01-30 16:23:07.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 23850159,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 23850159,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10537788,
+     "name": "03-quando-encilho-meu-cavalo-093518.mp3",
+     "mimeType": "audio/mpeg",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6456/03-quando-encilho-meu-cavalo-093518.mp3",
+     "createTimestamp": {
+      "date": "2025-11-18 05:37:17.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Música ao Ar Livre ",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6728,
+  "name": "TELA PLUS",
+  "shortDescription": "Tela Plus é uma plataforma brasileira de streaming cultural dedicada à exibição, circulação e valorização do audiovisual independente, periférico e autoral. Funciona como um espaço vivo de estreias, mostras, festivais digitais e formação de público, conectando realizadores e espectadores, fortalecendo carreiras e democratizando o acesso ao cinema brasileiro. 🎬✨",
+  "registrationFrom": {
+   "date": "2026-01-20 16:05:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2050-01-22 16:05:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2026-01-20 16:06:25.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-01-20 16:13:01.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 209586,
+   "name": "TELAPLUS.NET",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 11073303,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10520466,
+     "name": "pitch-impacta.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6327/pitch-impacta.pdf",
+     "createTimestamp": {
+      "date": "2025-11-05 19:45:21.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Arteterapia e sustentabilidade ",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6614,
+  "name": "Formulário de Escuta da Cultura: Mosaico de perfis, demandas e avaliação PNCC",
+  "shortDescription": "Questionário integra o Mapeamento do Programa Nacional de Comitês de Cultura (PNCC) do Ministério da Cultura.",
+  "registrationFrom": {
+   "date": "2026-01-09 09:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-12-16 12:41:25.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-01-08 12:05:05.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 15579360,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15579360,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6462,
+  "name": "VAGA PARA ARTISTAS SE APRESENTAREM",
+  "shortDescription": "A Roda Cultural do Parque União é um movimento que transforma vidas através da arte, criando oportunidades reais para artistas e jovens do Complexo da Maré. Nosso compromisso é proporcionar visibilidade, profissionalização e inclusão cultural por meio de atividades abertas e gratuitas para toda a comunidade.",
+  "registrationFrom": {
+   "date": "2026-01-01 12:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-11-19 19:33:01.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-11-20 17:42:49.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 209373,
+   "name": "RODA CULTURAL DO PARQUE UNIÃO",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 17591118,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6456,
+  "name": "Espetáculo/shows Vanderleibatista ",
+  "shortDescription": "Apresentação música ",
+  "registrationFrom": {
+   "date": "2025-11-18 05:22:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-11-18 05:16:40.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-11-18 05:50:22.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 18326416,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 18326416,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10537774,
+     "name": "vanderlei-batista-no-brilho-do-teu-olhar-radio-090844.mp3",
+     "mimeType": "audio/mpeg",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6456/vanderlei-batista-no-brilho-do-teu-olhar-radio-090844.mp3",
+     "createTimestamp": {
+      "date": "2025-11-18 05:30:54.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Música ao Ar Livre ",
+     "transformations": null
+    },
+    {
+     "id": 10537788,
+     "name": "03-quando-encilho-meu-cavalo-093518.mp3",
+     "mimeType": "audio/mpeg",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6456/03-quando-encilho-meu-cavalo-093518.mp3",
+     "createTimestamp": {
+      "date": "2025-11-18 05:37:17.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Música ao Ar Livre ",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6327,
+  "name": "Arteterapia e sustentabilidade ",
+  "shortDescription": "A Ecoart é fruto de mais de uma década de pesquisa, criação e impacto social.\nTransformamos resíduos, histórias e materiais descartados em design, educação ambiental e inclusão.",
+  "registrationFrom": {
+   "date": "2025-11-05 19:49:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-11-05 19:39:40.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-11-05 19:49:21.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 209325,
+   "name": "Ecoart Arteterapia e sustentabilidade ",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 17440252,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10520466,
+     "name": "pitch-impacta.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/6327/pitch-impacta.pdf",
+     "createTimestamp": {
+      "date": "2025-11-05 19:45:21.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Arteterapia e sustentabilidade ",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ }
+]

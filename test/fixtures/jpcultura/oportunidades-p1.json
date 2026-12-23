@@ -1,0 +1,3917 @@
+[
+ {
+  "id": 292,
+  "name": "Edital 60.014/2026 - Edital Walfredo Rodriguez de Fomento ao Audiovisual 2026/2027",
+  "shortDescription": "O Edital “Walfredo Rodriguez” de Fomento ao Audiovisual tem por objeto a seleção de projetos nos eixos de Desenvolvimento de Roteiro para Longa-metragem de Ficção ou Animação, Produção de Curta-metragem (Realizador Experiente e Novo Realizador) e Formação de Profissionais do Audiovisual",
+  "registrationFrom": {
+   "date": "2026-11-18 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2027-01-04 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-11-17 12:05:45.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-12-01 14:02:13.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "1275000",
+  "files": {
+   "downloads": [
+    {
+     "id": 136479,
+     "name": "anexo-i-documentos-para-inscricao-na-linha-desenvolvimento-pessoa-juridica.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-i-documentos-para-inscricao-na-linha-desenvolvimento-pessoa-juridica.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:45:51.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO I - DESENVOLVIMENTO PJ - DOCUMENTOS PARA INSCRIÇÃO",
+     "transformations": null
+    },
+    {
+     "id": 136480,
+     "name": "anexo-i-documentos-para-inscricao-na-linha-formacao-pessoa-fisica.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-i-documentos-para-inscricao-na-linha-formacao-pessoa-fisica.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:46:58.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO I - FORMAÇÃO PF - DOCUMENTOS PARA INSCRIÇÃO",
+     "transformations": null
+    },
+    {
+     "id": 136481,
+     "name": "anexo-i-documentos-para-inscricao-na-linha-producao-curta-metragem-novo-realizador-pessoa-fisica.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-i-documentos-para-inscricao-na-linha-producao-curta-metragem-novo-realizador-pessoa-fisica.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:47:38.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO I - PRODUÇÃO PF NOVO REALIZADOR - DOCUMENTOS PARA INSCRIÇÃO",
+     "transformations": null
+    },
+    {
+     "id": 136483,
+     "name": "anexo-ii-documentos-para-inscricao-na-linha-producao-curta-metragem-experiente-ou-novo-realizador-pessoa-juridica.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-ii-documentos-para-inscricao-na-linha-producao-curta-metragem-experiente-ou-novo-realizador-pessoa-juridica.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:50:18.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO II - PRODUÇÃO PJ - DOCUMENTOS PARA INSCRIÇÃO (NOVO REALIZADOR OU EXPERIENTE)",
+     "transformations": null
+    },
+    {
+     "id": 136484,
+     "name": "anexo-ii-curriculos-linha-desenvolvimento.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-ii-curriculos-linha-desenvolvimento.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:50:58.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO II - DESENVOLVIMENTO - CURRÍCULOS",
+     "transformations": null
+    },
+    {
+     "id": 136485,
+     "name": "anexo-ii-curriculos-linha-formacao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-ii-curriculos-linha-formacao.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:51:11.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO II - FORMAÇÃO - CURRÍCULOS",
+     "transformations": null
+    },
+    {
+     "id": 136486,
+     "name": "anexo-iii-curriculos-linha-producao-curta-metragem-experiente-ou-novo-realizador.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iii-curriculos-linha-producao-curta-metragem-experiente-ou-novo-realizador.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:52:26.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO III - PRODUÇÃO- CURRÍCULOS",
+     "transformations": null
+    },
+    {
+     "id": 136487,
+     "name": "anexo-iii-carta-s-de-anuencia-assinada-s-do-s-profissional-is-na-linha-desenvolvimento-pessoa-juridica.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iii-carta-s-de-anuencia-assinada-s-do-s-profissional-is-na-linha-desenvolvimento-pessoa-juridica.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:53:50.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO III - DESENVOLVIMENTO - CARTA DE ANUENCIA",
+     "transformations": null
+    },
+    {
+     "id": 136488,
+     "name": "anexo-iii-declaracao-de-residencia-por-terceiro-linha-formacao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iii-declaracao-de-residencia-por-terceiro-linha-formacao.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:54:48.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO III - FORMAÇÃO - DECLARAÇÃO DE RESIDENCIA POR TERCEIRO",
+     "transformations": null
+    },
+    {
+     "id": 136489,
+     "name": "anexo-iv-planilha-orcamentaria-linha-desenvolvimento.xlsx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iv-planilha-orcamentaria-linha-desenvolvimento.xlsx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:55:27.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO IV - DESENVOLVIMENTO - PLANILHA ORÇAMENTÁRIA",
+     "transformations": null
+    },
+    {
+     "id": 136490,
+     "name": "anexo-iv-planilha-orcamentaria-linha-formacao.xlsx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iv-planilha-orcamentaria-linha-formacao.xlsx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:55:54.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO IV - FORMAÇÃO - PLANILHA ORÇAMENTÁRIA",
+     "transformations": null
+    },
+    {
+     "id": 136491,
+     "name": "anexo-iv-plano-de-trabalho-eixo-producao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iv-plano-de-trabalho-eixo-producao.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:56:50.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO IV - PRODUÇÃO - PLANO DE TRABALHO",
+     "transformations": null
+    },
+    {
+     "id": 136492,
+     "name": "anexo-v-plano-de-trabalho-linha-desenvolvimento.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-v-plano-de-trabalho-linha-desenvolvimento.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:57:46.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO V - DESENVOLVIMENTO - PLANO DE TRABALHO",
+     "transformations": null
+    },
+    {
+     "id": 136493,
+     "name": "anexo-v-declaracao-de-residencia-por-terceiro-linha-producao-curta-metragem.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-v-declaracao-de-residencia-por-terceiro-linha-producao-curta-metragem.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:59:28.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO V - PRODUÇÃO - DECLARAÇÃO DE RESIDÊNCIA POR TERCEIRO",
+     "transformations": null
+    },
+    {
+     "id": 136494,
+     "name": "anexo-vi-declaracao-de-residencia-por-terceiro-na-linha-desenvolvimento.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-vi-declaracao-de-residencia-por-terceiro-na-linha-desenvolvimento.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:00:10.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VI - DESENVOLVIMENTO - DECLARAÇÃO DE RESIDÊNCIA POR TERCEIRO",
+     "transformations": null
+    },
+    {
+     "id": 136496,
+     "name": "anexo-viii-carta-s-de-anuencia-assinada-s-do-s-profissional-is-pessoa-juridica-linha-producao-curta-metragem.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-viii-carta-s-de-anuencia-assinada-s-do-s-profissional-is-pessoa-juridica-linha-producao-curta-metragem.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:02:19.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VIII - PRODUÇÃO PJ- CARTA DE ANUÊNCIA",
+     "transformations": null
+    },
+    {
+     "id": 136497,
+     "name": "anexo-vii-declaracao-de-aliquota-do-iss-ou-simples-nacional-na-linha-desenvolvimento.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-vii-declaracao-de-aliquota-do-iss-ou-simples-nacional-na-linha-desenvolvimento.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:03:45.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VII - DESENVOLVIMENTO - DECLARAÇÃO DO ISS OU SIMPLES NACIONAL",
+     "transformations": null
+    },
+    {
+     "id": 136499,
+     "name": "anexo-viii-declaracao-de-que-nao-emprega-menor-na-linha-desenvolvimento.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-viii-declaracao-de-que-nao-emprega-menor-na-linha-desenvolvimento.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:06:05.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VIII - DESENVOLVIMENTO - DECLARAÇÃO DE QUE NÃO EMPREGA MENOR",
+     "transformations": null
+    },
+    {
+     "id": 136500,
+     "name": "anexo-ix-declaracao-de-aliquota-do-iss-ou-simples-nacional-linha-producao-curta-metragem.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-ix-declaracao-de-aliquota-do-iss-ou-simples-nacional-linha-producao-curta-metragem.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:08:06.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO IX - PRODUÇÃO - DECLARAÇÃO DE ALIQUOTA DO SS OU SIMPLES NACIONAL",
+     "transformations": null
+    },
+    {
+     "id": 136501,
+     "name": "anexo-x-declaracao-de-que-nao-emprega-menor-linha-producao-curta-metragem.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-x-declaracao-de-que-nao-emprega-menor-linha-producao-curta-metragem.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:09:22.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO X - PRODUÇÃO - DECLARAÇÃO DE QUE NÃO EMPREGA MENOR",
+     "transformations": null
+    },
+    {
+     "id": 136817,
+     "name": "anexo-vii-producao-planilha-orcamentaria.xls",
+     "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-vii-producao-planilha-orcamentaria.xls",
+     "createTimestamp": {
+      "date": "2026-12-14 12:00:40.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VII - PRODUÇÃO - PLANILHA ORÇAMENTÁRIA",
+     "transformations": null
+    },
+    {
+     "id": 136938,
+     "name": "carnaval-tradicao-resultado-final-da-avaliacao-merito.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/290/carnaval-tradicao-resultado-final-da-avaliacao-merito.pdf",
+     "createTimestamp": {
+      "date": "2026-12-18 16:15:02.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Avaliação de Mérito",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 290,
+  "name": "Prêmio Carnaval Tradição 2027",
+  "shortDescription": "O objeto deste edital é a premiação de agentes culturais que tenham prestado relevante contribuição para a preservação e salvaguarda das culturas populares e do patrimônio imaterial de João Pessoa, PB, vinculados ao Carnaval Tradição de João Pessoa.",
+  "registrationFrom": {
+   "date": "2026-11-13 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-11-24 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-11-13 19:27:04.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-12-04 10:49:11.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "1749000",
+  "isContinuousFlow": false,
+  "files": {
+   "downloads": [
+    {
+     "id": 135302,
+     "name": "modelo-declaracao-de-representatividade.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/290/modelo-declaracao-de-representatividade.docx",
+     "createTimestamp": {
+      "date": "2026-11-14 08:20:03.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "DECLARAÇÃO DE REPRESENTAÇÃO DE GRUPO OU COLETIVO ",
+     "transformations": null
+    },
+    {
+     "id": 135303,
+     "name": "modelo-recibo-de-premiacao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/290/modelo-recibo-de-premiacao.docx",
+     "createTimestamp": {
+      "date": "2026-11-14 08:20:29.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "RECIBO DE PREMIAÇAO",
+     "transformations": null
+    },
+    {
+     "id": 136477,
+     "name": "carnaval-tradicao-resultado-preliminar-da-avaliacao-documental.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/290/carnaval-tradicao-resultado-preliminar-da-avaliacao-documental.pdf",
+     "createTimestamp": {
+      "date": "2026-11-30 19:57:41.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 136784,
+     "name": "carnaval-tradicao-resultado-preliminar-da-avaliacao-merito.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/290/carnaval-tradicao-resultado-preliminar-da-avaliacao-merito.pdf",
+     "createTimestamp": {
+      "date": "2026-12-11 08:39:45.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Avaliação de Mérito",
+     "transformations": null
+    },
+    {
+     "id": 132858,
+     "name": "resultado-final-da-analise-de-merito.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/273/resultado-final-da-analise-de-merito.pdf",
+     "createTimestamp": {
+      "date": "2026-05-20 17:53:17.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Analise de Mérito",
+     "transformations": null
+    }
+   ]
+  },
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 273,
+  "name": "EDITAL 60.011/2026 - APOIO AS QUADRILHAS JUNINAS 2026",
+  "shortDescription": "O objeto deste edital é o fomento aos grupos de cultura popular vinculados ao ciclo junino (Quadrilhas Juninas) para participação no São João Multicultural de João Pessoa no ano de 2026.",
+  "registrationFrom": {
+   "date": "2026-04-20 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-05-06 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-04-19 10:47:23.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-05-04 14:17:15.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica",
+   "Pessoa Física"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "790000",
+  "files": {
+   "downloads": [
+    {
+     "id": 127773,
+     "name": "edital-de-chamamento-publico-2026-fmc-quadrilhas-juninas.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/273/edital-de-chamamento-publico-2026-fmc-quadrilhas-juninas.pdf",
+     "createTimestamp": {
+      "date": "2026-04-19 10:52:58.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Edital 60.011/2026 - Apoio às Quadrilhas Juninas 2026",
+     "transformations": null
+    },
+    {
+     "id": 131877,
+     "name": "anexo-ii-equipe.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/273/anexo-ii-equipe.docx",
+     "createTimestamp": {
+      "date": "2026-04-27 16:16:02.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo II - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 131878,
+     "name": "anexo-iii-plano-de-trabalho.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/273/anexo-iii-plano-de-trabalho.docx",
+     "createTimestamp": {
+      "date": "2026-04-27 16:16:24.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo III - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 131879,
+     "name": "anexo-iv-declaracao-de-representacao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/273/anexo-iv-declaracao-de-representacao.docx",
+     "createTimestamp": {
+      "date": "2026-04-27 16:16:40.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo IV- Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 131880,
+     "name": "anexo-v-termo-de-cessao-de-uso-de-imagem.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/273/anexo-v-termo-de-cessao-de-uso-de-imagem.docx",
+     "createTimestamp": {
+      "date": "2026-04-27 16:16:55.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo V- Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 131881,
+     "name": "anexo-vii-relatorio-de-execucao-do-objeto.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/273/anexo-vii-relatorio-de-execucao-do-objeto.docx",
+     "createTimestamp": {
+      "date": "2026-04-27 16:17:06.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo VII- Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 132750,
+     "name": "edital-de-chamamento-publico-2026-fmc-quadrilhas-juninas-retif-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/273/edital-de-chamamento-publico-2026-fmc-quadrilhas-juninas-retif-01.pdf",
+     "createTimestamp": {
+      "date": "2026-05-13 09:22:23.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Rettificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 132753,
+     "name": "resultado-preliminar-da-analise-documental.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/273/resultado-preliminar-da-analise-documental.pdf",
+     "createTimestamp": {
+      "date": "2026-05-13 09:24:12.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Análise Documental",
+     "transformations": null
+    },
+    {
+     "id": 134048,
+     "name": "edital-60-009-2026-pnab-2025-2026-ata-de-homologacao-do-resultado-final.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/271/edital-60-009-2026-pnab-2025-2026-ata-de-homologacao-do-resultado-final.pdf",
+     "createTimestamp": {
+      "date": "2026-07-17 09:01:23.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Ata de Homologação do Resultado Final",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 271,
+  "name": "EDITAL 60.009/2026 - FOMENTO A OSC - MROSC - PNAB CICLO 2 - 2025/2026",
+  "shortDescription": "seleção de propostas para a celebração de parceria com a Fundação Cultural de João pessoa -Funjope, por intermédio do Fundo Municipal de Cultura-FMC e por meio da formalização de termo de fomento. O termo de fomento terá por objeto a concessão de apoio da Administração Pública para a execução de projetos descritos no Anexo I do edital, a serem desenvolvidos poR oscS.",
+  "registrationFrom": {
+   "date": "2026-04-06 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-05-22 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-04-01 16:11:22.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-06-19 10:41:14.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "100000",
+  "files": {
+   "downloads": [
+    {
+     "id": 125601,
+     "name": "edital-60-009-2026-pnab-2025-anexo-iii-a-equipe.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/271/edital-60-009-2026-pnab-2025-anexo-iii-a-equipe.docx",
+     "createTimestamp": {
+      "date": "2026-04-01 19:00:47.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo III-A - EQUIPE - MODELO",
+     "transformations": null
+    },
+    {
+     "id": 125602,
+     "name": "edital-60-009-2026-pnab-2025-anexo-iii-b-cronograma-de-execucao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/271/edital-60-009-2026-pnab-2025-anexo-iii-b-cronograma-de-execucao.docx",
+     "createTimestamp": {
+      "date": "2026-04-01 19:01:10.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo III-B - CRONOGRAMA - MODELO",
+     "transformations": null
+    },
+    {
+     "id": 125603,
+     "name": "edital-60-009-2026-pnab-2025-anexo-iii-c-planilha-orcamentaria.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/271/edital-60-009-2026-pnab-2025-anexo-iii-c-planilha-orcamentaria.docx",
+     "createTimestamp": {
+      "date": "2026-04-01 19:01:36.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo III-C - PLANILHA ORÇAMENTARIA - MODELO",
+     "transformations": null
+    },
+    {
+     "id": 125604,
+     "name": "edital-60-009-2026-pnab-2025-declaracao-etnico-racial.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/271/edital-60-009-2026-pnab-2025-declaracao-etnico-racial.docx",
+     "createTimestamp": {
+      "date": "2026-04-01 19:06:55.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "MODELO AUTO DECLARAÇÃO ETNICO RACIAL",
+     "transformations": null
+    },
+    {
+     "id": 125605,
+     "name": "edital-60-009-declaracao-de-pertencimento-etnico-indigena.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/271/edital-60-009-declaracao-de-pertencimento-etnico-indigena.docx",
+     "createTimestamp": {
+      "date": "2026-04-01 19:07:28.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "MODELO DECLARAÇÃO DE PERTENCIMENTO ETNICO INDIGENA",
+     "transformations": null
+    },
+    {
+     "id": 125606,
+     "name": "edital-60-009-pnab-2025-declaracao-pessoa-com-deficiencia.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/271/edital-60-009-pnab-2025-declaracao-pessoa-com-deficiencia.docx",
+     "createTimestamp": {
+      "date": "2026-04-01 19:07:47.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "MODELO DECLARAÇÃO DE PCD",
+     "transformations": null
+    },
+    {
+     "id": 133573,
+     "name": "edital-60-009-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/271/edital-60-009-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-19 10:40:14.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 133621,
+     "name": "edital-60-009-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/271/edital-60-009-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-26 07:54:25.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 134108,
+     "name": "edital-60-007-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/edital-60-007-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-07-27 09:39:21.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 269,
+  "name": "EDITAL 60.007/2026 -  BOLSAS CULTURA VIVA - MESTRAS E MESTRES - PNAB CICLO 2 - 2025/2026 ",
+  "shortDescription": "O objeto deste Edital é a concessão de Bolsas Cultura Viva para Mestras e Mestres das Culturas Tradicionais e Populares, destinadas exclusivamente a pessoas físicas que, vinculadas ao menos um ponto ou pontão de cultura, desenvolvam atividades culturais que colaborem para as finalidades da PNCV.",
+  "registrationFrom": {
+   "date": "2026-04-06 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-05-22 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-04-01 08:18:31.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-06-16 19:45:41.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "117600",
+  "files": {
+   "downloads": [
+    {
+     "id": 132832,
+     "name": "pnab-2026-bolsas-cv-anexo-4-declaracao-de-parceria.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/pnab-2026-bolsas-cv-anexo-4-declaracao-de-parceria.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:28:03.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 4 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 132833,
+     "name": "pnab-2026-bolsas-cv-anexo-5-plano-de-atividades.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/pnab-2026-bolsas-cv-anexo-5-plano-de-atividades.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:28:14.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 5 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 132837,
+     "name": "pnab-2026-bolsas-cv-anexo-9-modelo-de-autodeclaracao-de-residencia-e-atuacao-para-estrangeiros.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/pnab-2026-bolsas-cv-anexo-9-modelo-de-autodeclaracao-de-residencia-e-atuacao-para-estrangeiros.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:29:02.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 9 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 132838,
+     "name": "pnab-2026-bolsas-cv-anexo-10-formulario-para-pedido-de-recurso.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/pnab-2026-bolsas-cv-anexo-10-formulario-para-pedido-de-recurso.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:29:22.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 10 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 132839,
+     "name": "pnab-2026-bolsas-cv-anexo-11-relatorio-do-bolsista.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/pnab-2026-bolsas-cv-anexo-11-relatorio-do-bolsista.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:29:39.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 11 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 132840,
+     "name": "pnab-2026-bolsas-cv-anexo-6-declaracao-de-reconhecimento-da-comunidade.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/pnab-2026-bolsas-cv-anexo-6-declaracao-de-reconhecimento-da-comunidade.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:31:01.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 6 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 132841,
+     "name": "pnab-2026-bolsas-cv-anexo-7-modelo-de-autodeclaracao-etnico-racial.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/pnab-2026-bolsas-cv-anexo-7-modelo-de-autodeclaracao-etnico-racial.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:31:25.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 7 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 132842,
+     "name": "pnab-2026-bolsas-cv-anexo-8-modelo-de-autodeclaracao-de-pcd.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/pnab-2026-bolsas-cv-anexo-8-modelo-de-autodeclaracao-de-pcd.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:31:50.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 8 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 133553,
+     "name": "edital-60-007-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/edital-60-007-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-16 17:40:57.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 133624,
+     "name": "pnab-2025-edital-bolsas-cultura-viva-retificacao-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/pnab-2025-edital-bolsas-cultura-viva-retificacao-01.pdf",
+     "createTimestamp": {
+      "date": "2026-06-26 08:00:10.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 133700,
+     "name": "edital-60-007-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/edital-60-007-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-30 19:08:33.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 134047,
+     "name": "edital-60-007-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/edital-60-007-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-07-17 08:58:57.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 134102,
+     "name": "pnab-2025-edital-bolsas-cultura-viva-retificacao-02.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/269/pnab-2025-edital-bolsas-cultura-viva-retificacao-02.pdf",
+     "createTimestamp": {
+      "date": "2026-07-27 08:37:27.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 02 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 134869,
+     "name": "pnab-2025-edital-premiacao-pontos-de-cultura-retif-no-03-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/pnab-2025-edital-premiacao-pontos-de-cultura-retif-no-03-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-10-06 13:48:44.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação de Suplentes",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 267,
+  "name": "Edital 60.010/2026 - PREMIAÇÃO DE PONTOS E PONTÕES DE CULTURA - PNAB CICLO 2 - 2025/2026",
+  "shortDescription": "Este Edital tem por objeto a premiação de 07 (sete) iniciativas, atividades ou ações já realizadas por Pontos e Pontões de Cultura, nos termos da Política Nacional de Cultura Viva.",
+  "registrationFrom": {
+   "date": "2026-04-06 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-05-22 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-03-31 20:09:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-09-11 21:57:33.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "210000",
+  "files": {
+   "downloads": [
+    {
+     "id": 132822,
+     "name": "anexo-04-declaracao-de-representacao-do-grupo-coletivo-cultural.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/anexo-04-declaracao-de-representacao-do-grupo-coletivo-cultural.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 09:46:42.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 4 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 132823,
+     "name": "anexo-04-declaracao-de-representacao-do-grupo-coletivo-cultural-2.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/anexo-04-declaracao-de-representacao-do-grupo-coletivo-cultural-2.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 09:47:30.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 5 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 132824,
+     "name": "anexo-06-modelo-de-autodeclaracao-para-pessoa-com-deficiencia-edital-premiacao-pontos-e-pontoes-de-cultura.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/anexo-06-modelo-de-autodeclaracao-para-pessoa-com-deficiencia-edital-premiacao-pontos-e-pontoes-de-cultura.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 09:48:07.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 6 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 132825,
+     "name": "anexo-07-formulario-para-pedido-de-recurso-etapa-de-selecao-e-etapa-de-habilitacao-1.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/anexo-07-formulario-para-pedido-de-recurso-etapa-de-selecao-e-etapa-de-habilitacao-1.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 09:49:01.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 7 Editavel",
+     "transformations": null
+    },
+    {
+     "id": 133570,
+     "name": "edital-60-010-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/edital-60-010-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-19 10:34:50.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 133628,
+     "name": "pnab-2025-edital-premiacao-pontos-de-cultura-retificacao-no-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/pnab-2025-edital-premiacao-pontos-de-cultura-retificacao-no-01.pdf",
+     "createTimestamp": {
+      "date": "2026-06-26 08:17:42.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 133696,
+     "name": "edital-60-010-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/edital-60-010-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-30 18:52:44.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 134044,
+     "name": "edital-60-010-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/edital-60-010-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-07-17 08:52:23.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 134104,
+     "name": "pnab-2025-edital-premiacao-pontos-de-cultura-retificacao-no-02.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/pnab-2025-edital-premiacao-pontos-de-cultura-retificacao-no-02.pdf",
+     "createTimestamp": {
+      "date": "2026-07-27 08:41:59.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 02 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 134106,
+     "name": "edital-60-010-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/edital-60-010-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-07-27 09:36:23.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 134478,
+     "name": "pnab-2025-edital-premiacao-pontos-de-cultura-retificacao-no-03.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/pnab-2025-edital-premiacao-pontos-de-cultura-retificacao-no-03.pdf",
+     "createTimestamp": {
+      "date": "2026-09-11 21:56:44.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 03 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 134694,
+     "name": "pnab-2025-edital-premiacao-pontos-de-cultura-retif-no-03-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/267/pnab-2025-edital-premiacao-pontos-de-cultura-retif-no-03-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-09-28 09:05:09.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação de Suplentes",
+     "transformations": null
+    },
+    {
+     "id": 134865,
+     "name": "pnab-2025-edital-tcc-pontos-de-cultura-retif-no-03-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/pnab-2025-edital-tcc-pontos-de-cultura-retif-no-03-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-10-06 13:39:23.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação de Suplentes ",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 265,
+  "name": "Edital 60.008/2026 - TCC PONTOS E PONTÕES DE CULTURA - PNAB CICLO 2 - 2025/2026",
+  "shortDescription": "Este Edital tem por objeto a seleção de 09 (nove) projetos de Pontos de Cultura e 01 (um) projeto de Pontão de Cultura que promovam o acesso da população aos bens e aos serviços culturais nos territórios e comunidades onde atuam, nos termos da Política Nacional de Cultura Viva.  ",
+  "registrationFrom": {
+   "date": "2026-04-06 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-05-22 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-03-30 20:49:34.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-06-30 19:01:49.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "1200000",
+  "files": {
+   "downloads": [
+    {
+     "id": 132826,
+     "name": "anexo-04-plano-de-trabalho.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/anexo-04-plano-de-trabalho.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:21:26.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 4 Editável",
+     "transformations": null
+    },
+    {
+     "id": 132827,
+     "name": "anexo-05-plano-de-aplicacao-de-recursos.xlsx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/anexo-05-plano-de-aplicacao-de-recursos.xlsx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:21:40.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 5 Editável",
+     "transformations": null
+    },
+    {
+     "id": 132828,
+     "name": "anexo-06-modelo-de-autodeclaracao-etnico-racial.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/anexo-06-modelo-de-autodeclaracao-etnico-racial.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:21:54.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 6 Editável",
+     "transformations": null
+    },
+    {
+     "id": 132829,
+     "name": "anexo-07-modelo-de-autodeclaracao-para-pessoa-com-deficiencia.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/anexo-07-modelo-de-autodeclaracao-para-pessoa-com-deficiencia.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:22:10.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 7 Editável",
+     "transformations": null
+    },
+    {
+     "id": 132830,
+     "name": "anexo-08-formulario-para-pedido-de-recurso-etapa-de-selecao-e-etapa-de-habilitacao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/anexo-08-formulario-para-pedido-de-recurso-etapa-de-selecao-e-etapa-de-habilitacao.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:22:27.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 8 Editável",
+     "transformations": null
+    },
+    {
+     "id": 132831,
+     "name": "anexo-09-declaracao-conjunta.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/anexo-09-declaracao-conjunta.docx",
+     "createTimestamp": {
+      "date": "2026-05-18 10:22:38.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo 9 Editável",
+     "transformations": null
+    },
+    {
+     "id": 133571,
+     "name": "edital-60-008-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/edital-60-008-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-19 10:38:27.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 133626,
+     "name": "pnab-2025-edital-tcc-pontos-de-cultura-retificacao-no-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/pnab-2025-edital-tcc-pontos-de-cultura-retificacao-no-01.pdf",
+     "createTimestamp": {
+      "date": "2026-06-26 08:13:15.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 133698,
+     "name": "edital-60-008-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/edital-60-008-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-30 19:01:20.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 134243,
+     "name": "pnab-2025-edital-tcc-pontos-de-cultura-retificacao-no-02.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/pnab-2025-edital-tcc-pontos-de-cultura-retificacao-no-02.pdf",
+     "createTimestamp": {
+      "date": "2026-08-12 19:38:21.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 02 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 134281,
+     "name": "edital-60-008-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/edital-60-008-2026-pnab-2025-2026-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-08-18 11:15:36.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 134282,
+     "name": "edital-60-008-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/edital-60-008-2026-pnab-2025-2026-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-08-18 11:15:54.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 134476,
+     "name": "pnab-2025-edital-tcc-pontos-de-cultura-retificacao-no-03.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/pnab-2025-edital-tcc-pontos-de-cultura-retificacao-no-03.pdf",
+     "createTimestamp": {
+      "date": "2026-09-11 21:53:47.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 03 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 134689,
+     "name": "pnab-2025-edital-tcc-pontos-de-cultura-retif-no-03-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/265/pnab-2025-edital-tcc-pontos-de-cultura-retif-no-03-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-09-28 08:56:25.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação de Suplentes",
+     "transformations": null
+    },
+    {
+     "id": 134873,
+     "name": "pnab-2025-edital-bolsas-culturais-retif-02-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/pnab-2025-edital-bolsas-culturais-retif-02-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-10-06 13:57:16.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação de Suplentes 2",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 263,
+  "name": "EDITAL 60.006/2026 - BOLSAS CULTURAIS - PNAB CICLO 2 - 2025/2026",
+  "shortDescription": "O objeto deste Edital é a seleção de projetos culturais para recebimento de Bolsa de pesquisa, promoção, difusão, circulação, intercâmbio e residência cultural.",
+  "registrationFrom": {
+   "date": "2026-03-11 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-04-24 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-03-10 19:54:40.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-05-26 06:14:40.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "450000",
+  "files": {
+   "downloads": [
+    {
+     "id": 124077,
+     "name": "pnab-2025-bolsas-anexo-iv-declaracao-de-representacao-de-grupo-ou-coletivo.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/pnab-2025-bolsas-anexo-iv-declaracao-de-representacao-de-grupo-ou-coletivo.docx",
+     "createTimestamp": {
+      "date": "2026-03-19 08:21:00.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo IV - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 124078,
+     "name": "pnab-2025-bolsas-anexo-v-declaracao-etnico-racial.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/pnab-2025-bolsas-anexo-v-declaracao-etnico-racial.docx",
+     "createTimestamp": {
+      "date": "2026-03-19 08:21:24.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo V - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 124079,
+     "name": "pnab-2025-bolsas-anexo-vi-declaracao-de-pertencimento-etnico-indigena.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/pnab-2025-bolsas-anexo-vi-declaracao-de-pertencimento-etnico-indigena.docx",
+     "createTimestamp": {
+      "date": "2026-03-19 08:21:41.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo VI - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 124080,
+     "name": "pnab-2025-bolsas-anexo-vii-declaracao-de-pcd.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/pnab-2025-bolsas-anexo-vii-declaracao-de-pcd.docx",
+     "createTimestamp": {
+      "date": "2026-03-19 08:21:58.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo VII - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 124081,
+     "name": "pnab-2025-bolsas-anexo-viii-formulario-de-recurso.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/pnab-2025-bolsas-anexo-viii-formulario-de-recurso.docx",
+     "createTimestamp": {
+      "date": "2026-03-19 08:22:11.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo VIII - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 124083,
+     "name": "pnab-2025-bolsas-anexo-x-relatorio-do-bolsista.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/pnab-2025-bolsas-anexo-x-relatorio-do-bolsista.docx",
+     "createTimestamp": {
+      "date": "2026-03-19 08:23:54.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo X - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 133352,
+     "name": "edital-60-006-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/edital-60-006-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-05-25 11:26:37.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 133417,
+     "name": "edital-60-006-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/edital-60-006-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-03 13:50:43.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 133507,
+     "name": "edital-60-006-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-republicacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/edital-60-006-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-republicacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-11 10:47:28.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção - Republicação",
+     "transformations": null
+    },
+    {
+     "id": 133613,
+     "name": "pnab-2025-edital-bolsas-culturais-retificacao-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/pnab-2025-edital-bolsas-culturais-retificacao-01.pdf",
+     "createTimestamp": {
+      "date": "2026-06-26 07:41:30.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 133616,
+     "name": "edital-60-006-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/edital-60-006-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-26 07:43:38.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 133845,
+     "name": "edital-60-006-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/edital-60-006-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-07-02 20:31:11.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 134027,
+     "name": "edital-60-006-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/edital-60-006-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar.pdf",
+     "createTimestamp": {
+      "date": "2026-07-13 10:36:06.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Convocação de Suplentes 1",
+     "transformations": null
+    },
+    {
+     "id": 134239,
+     "name": "edital-60-006-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao-complementar.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/edital-60-006-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao-complementar.pdf",
+     "createTimestamp": {
+      "date": "2026-08-12 09:18:11.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação Complementar 1",
+     "transformations": null
+    },
+    {
+     "id": 134240,
+     "name": "edital-60-006-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar-2.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/edital-60-006-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar-2.pdf",
+     "createTimestamp": {
+      "date": "2026-08-12 09:18:30.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação Complementar 1",
+     "transformations": null
+    },
+    {
+     "id": 134480,
+     "name": "pnab-2025-edital-bolsas-culturais-retificacao-02.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/pnab-2025-edital-bolsas-culturais-retificacao-02.pdf",
+     "createTimestamp": {
+      "date": "2026-09-11 21:58:53.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 02 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 134698,
+     "name": "pnab-2025-edital-bolsas-culturais-retif-02-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/263/pnab-2025-edital-bolsas-culturais-retif-02-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-09-28 09:11:04.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação de Suplentes 2",
+     "transformations": null
+    },
+    {
+     "id": 134871,
+     "name": "pnab-2025-edital-premio-joao-balula-retif-02-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/pnab-2025-edital-premio-joao-balula-retif-02-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-10-06 13:53:12.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação de Suplentes 2",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 261,
+  "name": "EDITAL 60.005/2026 - PRÊMIO JOÃO BALULA 2026 - PNAB CICLO 2 - 2025/2026",
+  "shortDescription": "Premiação de agentes culturais autodeclarados negros (pretos e pardos) que residem ou atuam em áreas periféricas ou pertencentes a povos e comunidades tradicionais, que tenham prestado relevante contribuição ao desenvolvimento artístico ou cultural do município de João Pessoa, PB. ",
+  "registrationFrom": {
+   "date": "2026-03-11 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-04-24 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-03-10 18:53:30.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-05-26 06:11:10.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "525000",
+  "files": {
+   "downloads": [
+    {
+     "id": 124084,
+     "name": "pnab-2025-pjb-anexo-iv-declaracao-de-representacao-de-grupo-ou-coletivo-cultural.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/pnab-2025-pjb-anexo-iv-declaracao-de-representacao-de-grupo-ou-coletivo-cultural.docx",
+     "createTimestamp": {
+      "date": "2026-03-19 08:32:46.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo IV - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 124085,
+     "name": "pnab-2025-pjb-anexo-vi-declaracao-etnico-racial.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/pnab-2025-pjb-anexo-vi-declaracao-etnico-racial.docx",
+     "createTimestamp": {
+      "date": "2026-03-19 08:33:06.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo VI - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 124086,
+     "name": "pnab-2025-pjb-anexo-vii-declaracao-de-pertencimento-etnico-indigena.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/pnab-2025-pjb-anexo-vii-declaracao-de-pertencimento-etnico-indigena.docx",
+     "createTimestamp": {
+      "date": "2026-03-19 08:33:31.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo VII - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 124087,
+     "name": "pnab-2025-pjb-anexo-viii-auto-declaracao-de-pessoa-com-deficiencia.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/pnab-2025-pjb-anexo-viii-auto-declaracao-de-pessoa-com-deficiencia.docx",
+     "createTimestamp": {
+      "date": "2026-03-19 08:33:58.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo VIII - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 133350,
+     "name": "edital-60-005-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/edital-60-005-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-05-25 11:21:38.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 133415,
+     "name": "edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-03 13:49:11.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 133612,
+     "name": "edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-republicacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-republicacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-25 14:47:29.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção - Republicação",
+     "transformations": null
+    },
+    {
+     "id": 133617,
+     "name": "edital-60-005-2026-pnab-2025-edital-premio-joao-balula-retificacao-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/edital-60-005-2026-pnab-2025-edital-premio-joao-balula-retificacao-01.pdf",
+     "createTimestamp": {
+      "date": "2026-06-26 07:47:39.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 133620,
+     "name": "edital-60-005-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/edital-60-005-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-26 07:50:54.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 133847,
+     "name": "edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-07-02 20:34:33.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 134025,
+     "name": "edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar.pdf",
+     "createTimestamp": {
+      "date": "2026-07-13 10:31:02.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Convocação de Suplentes 1",
+     "transformations": null
+    },
+    {
+     "id": 134237,
+     "name": "edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar-2.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar-2.pdf",
+     "createTimestamp": {
+      "date": "2026-08-12 08:42:55.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação Complementar 1",
+     "transformations": null
+    },
+    {
+     "id": 134270,
+     "name": "edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-republicacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/edital-60-005-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-republicacao.pdf",
+     "createTimestamp": {
+      "date": "2026-08-17 08:51:11.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação - Republicado",
+     "transformations": null
+    },
+    {
+     "id": 134482,
+     "name": "pnab-2025-edital-premio-joao-balula-retificacao-02.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/pnab-2025-edital-premio-joao-balula-retificacao-02.pdf",
+     "createTimestamp": {
+      "date": "2026-09-11 22:01:01.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 02 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 134696,
+     "name": "pnab-2025-edital-premio-joao-balula-retif-02-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/261/pnab-2025-edital-premio-joao-balula-retif-02-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-09-28 09:07:53.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação de Suplentes 2",
+     "transformations": null
+    },
+    {
+     "id": 123980,
+     "name": "resultado-final-da-analise-de-merito.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/253/resultado-final-da-analise-de-merito.pdf",
+     "createTimestamp": {
+      "date": "2026-03-18 15:33:33.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "RESULTADO FINAL DA ANÁLISE DE MÉRITO",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 253,
+  "name": "EDITAL 60.004/2026 - PRÊMIO \"PAIXÃO DE CRISTO NOS BAIRROS - 2026\"",
+  "shortDescription": "Premiação de 10 (dez) propostas de montagem de espetáculos  cênicos que serão apresentados nos bairros da cidade de João Pessoa, durante a Semana Santa, tendo como objetivos o incentivo da cultura nas comunidades, a promoção da melhoria e manutenção dos espetáculos, o fortalecimento do turismo interno e consequentemente, a geração de trabalho e renda, impulsionando a economia local.",
+  "registrationFrom": {
+   "date": "2026-01-28 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-02-13 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-01-26 08:45:56.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-02-18 16:22:13.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Coletivo",
+   "Pessoa Física",
+   "MEI",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "110000",
+  "files": {
+   "downloads": [
+    {
+     "id": 89856,
+     "name": "edital-2026-anexos-editaveis.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/253/edital-2026-anexos-editaveis.docx",
+     "createTimestamp": {
+      "date": "2026-01-30 10:07:13.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Modelos de Anexos Editáveis",
+     "transformations": null
+    },
+    {
+     "id": 110158,
+     "name": "paixao-nos-bairros-2026-resultado-da-analise-documental.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/253/paixao-nos-bairros-2026-resultado-da-analise-documental.pdf",
+     "createTimestamp": {
+      "date": "2026-02-24 08:13:36.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "RESULTADO PRELIMINAR DA ANÁLISE DOCUMENTAL",
+     "transformations": null
+    },
+    {
+     "id": 113128,
+     "name": "ata-do-resultado-final-da-analise-documental.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/253/ata-do-resultado-final-da-analise-documental.pdf",
+     "createTimestamp": {
+      "date": "2026-03-03 09:06:25.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ATA DO RESULTADO FINAL DA ANALISE DOCUMENTAL ",
+     "transformations": null
+    },
+    {
+     "id": 115289,
+     "name": "ata-do-resultado-final-da-analise-documental-retificacao-1.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/253/ata-do-resultado-final-da-analise-documental-retificacao-1.pdf",
+     "createTimestamp": {
+      "date": "2026-03-05 13:03:49.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "RETIFICAÇÃO 1 - ATA DO RESULTADO FINAL DA ANALISE DOCUMENTAL ",
+     "transformations": null
+    },
+    {
+     "id": 122724,
+     "name": "resultado-preliminar-da-avaliacao-de-merito.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/253/resultado-preliminar-da-avaliacao-de-merito.pdf",
+     "createTimestamp": {
+      "date": "2026-03-10 15:48:04.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "RESULTADO PRELIMINAR DA ANÁLISE DE MÉRITO",
+     "transformations": null
+    },
+    {
+     "id": 113154,
+     "name": "audicao-resultado-final-2026.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/251/audicao-resultado-final-2026.pdf",
+     "createTimestamp": {
+      "date": "2026-03-03 11:17:24.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Audição",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 251,
+  "name": "Edital 60.003/2026 - AUDIÇÃO PARA PAIXÃO DE CRISTO 2026",
+  "shortDescription": "Constitui objeto desta Chamada Pública a realização de audição destinada à seleção de atores, atrizes e figurantes para composição do elenco para a montagem do espetáculo “Paixão de Cristo” no ano de 2026, distribuídos conforme Quadro de Necessidades (Anexo I) do presente edital.",
+  "registrationFrom": {
+   "date": "2026-01-28 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-02-13 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-01-14 07:49:01.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-01-29 07:44:42.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "179520",
+  "files": {
+   "downloads": [
+    {
+     "id": 109149,
+     "name": "resultado-preliminar-da-analise-documental.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/251/resultado-preliminar-da-analise-documental.pdf",
+     "createTimestamp": {
+      "date": "2026-02-21 09:25:29.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado preliminar da análise documental",
+     "transformations": null
+    },
+    {
+     "id": 110961,
+     "name": "resultado-final-pos-recurso.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/251/resultado-final-pos-recurso.pdf",
+     "createTimestamp": {
+      "date": "2026-02-26 13:52:06.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final Pós Recurso de Análise Documental",
+     "transformations": null
+    },
+    {
+     "id": 134867,
+     "name": "edital-60-010-pnab-2025-edital-de-subsidio-retif-05-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-edital-de-subsidio-retif-05-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-10-06 13:45:47.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação de Suplentes 2",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 248,
+  "name": "EDITAL 60.010/2025 - SUBSIDIO A ESPAÇOS, AMBIENTES E INICIATIVAS ARTÍSTICO-CULTURAIS - PNAB CICLO 2 - 2025/2026",
+  "shortDescription": "O objeto deste Edital é a seleção de 18 (dezoito) espaços, ambientes e iniciativas artístico culturais para receberem subsídio para manutenção nas categorias descritas no Anexo I, com o objetivo de incentivar as diversas formas de manifestações culturais do Município de João Pessoa.",
+  "registrationFrom": {
+   "date": "2026-01-02 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-03-06 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-01-01 11:18:28.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-06-30 18:44:33.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "700000",
+  "files": {
+   "downloads": [
+    {
+     "id": 76362,
+     "name": "edital-60-010-pnab-2025-subsidio-anexo-iii-a-equipe.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-subsidio-anexo-iii-a-equipe.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:17:31.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.010 - PNAB 2025 - SUBSIDIO - ANEXO III-A - EQUIPE",
+     "transformations": null
+    },
+    {
+     "id": 76363,
+     "name": "edital-60-010-pnab-2025-subsidio-anexo-iii-b-cronograma.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-subsidio-anexo-iii-b-cronograma.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:17:54.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.010 - PNAB 2025 - SUBSIDIO - ANEXO III-B - CRONOGRAMA",
+     "transformations": null
+    },
+    {
+     "id": 76364,
+     "name": "edital-60-010-pnab-2025-subsidio-anexo-iii-c-planilha-orcamentaria.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-subsidio-anexo-iii-c-planilha-orcamentaria.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:18:19.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.010 - PNAB 2025 - SUBSIDIO - ANEXO III-C - PLANILHA ORÇAMENTÁRIA",
+     "transformations": null
+    },
+    {
+     "id": 76365,
+     "name": "edital-60-010-pnab-2025-subsidio-anexo-iv-declaracao-de-representacao-de-grupo-ou-coletivo-sem-cnpj.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-subsidio-anexo-iv-declaracao-de-representacao-de-grupo-ou-coletivo-sem-cnpj.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:18:53.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.010 - PNAB 2025 - SUBSIDIO - ANEXO IV- DECLARAÇÃO DE REPRESENTAÇÃO DE GRUPO OU COLETIVO SEM CNPJ",
+     "transformations": null
+    },
+    {
+     "id": 76366,
+     "name": "edital-60-010-pnab-2025-subsidio-anexo-v-declaracao-etnico-racial.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-subsidio-anexo-v-declaracao-etnico-racial.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:19:18.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.010 - PNAB 2025 - SUBSIDIO - ANEXO V - DECLARAÇÃO ETNICO-RACIAL",
+     "transformations": null
+    },
+    {
+     "id": 76367,
+     "name": "edital-60-010-pnab-2025-subsidio-anexo-vi-declaracao-de-pertencimento-etnico-indigena.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-subsidio-anexo-vi-declaracao-de-pertencimento-etnico-indigena.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:19:48.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.010 - PNAB 2025 - SUBSIDIO - ANEXO VI - DECLARAÇÃO DE PERTENCIMENTO ETNICO-INDIGENA",
+     "transformations": null
+    },
+    {
+     "id": 76368,
+     "name": "edital-60-010-pnab-2025-subsidio-anexo-vii-auto-declaracao-de-pessoa-com-deficiencia.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-subsidio-anexo-vii-auto-declaracao-de-pessoa-com-deficiencia.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:20:18.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.010 - PNAB 2025 - SUBSIDIO - ANEXO VII - AUTO DECLARAÇÃO DE PESSOA COM DEFICIÊNCIA",
+     "transformations": null
+    },
+    {
+     "id": 76369,
+     "name": "edital-60-010-pnab-2025-subsidio-anexo-viii-formulario-de-recurso.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-subsidio-anexo-viii-formulario-de-recurso.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:21:04.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.010 - PNAB 2025 - SUBSIDIO - ANEXO VIII - FORMULARIO DE RECURSO",
+     "transformations": null
+    },
+    {
+     "id": 76370,
+     "name": "edital-60-010-pnab-2025-subsidio-anexo-x-relatorio-de-execucao-do-objeto.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-subsidio-anexo-x-relatorio-de-execucao-do-objeto.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:21:38.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.010 - PNAB 2025 - SUBSIDIO - ANEXO X - RELATORIO DE EXECUÇÃO DO OBJETO",
+     "transformations": null
+    },
+    {
+     "id": 107149,
+     "name": "edital-60-010-pnab-2025-edital-de-subsidio-retif-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-edital-de-subsidio-retif-01.pdf",
+     "createTimestamp": {
+      "date": "2026-02-20 07:37:04.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 126658,
+     "name": "edital-60-010-pnab-2025-edital-de-subsidio-retif-02.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-edital-de-subsidio-retif-02.pdf",
+     "createTimestamp": {
+      "date": "2026-04-10 17:46:58.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 02 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 131822,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-04-25 11:03:04.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 132683,
+     "name": "edital-60-010-pnab-2025-edital-de-subsidio-retif-03.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-edital-de-subsidio-retif-03.pdf",
+     "createTimestamp": {
+      "date": "2026-05-06 16:07:35.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 03 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 132759,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-05-15 18:00:39.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 132860,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-repub.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-repub.pdf",
+     "createTimestamp": {
+      "date": "2026-05-20 17:58:22.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção - Republicado",
+     "transformations": null
+    },
+    {
+     "id": 133423,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-republicacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-republicacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-04 18:51:18.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção - Republicação",
+     "transformations": null
+    },
+    {
+     "id": 133477,
+     "name": "edital-60-010-pnab-2025-edital-de-subsidio-retif-04.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-edital-de-subsidio-retif-04.pdf",
+     "createTimestamp": {
+      "date": "2026-06-09 10:29:57.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 04 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 133578,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-20 09:29:00.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 133694,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-30 18:43:53.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 133851,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-republicacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-republicacao.pdf",
+     "createTimestamp": {
+      "date": "2026-07-02 20:44:31.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação - Republicado",
+     "transformations": null
+    },
+    {
+     "id": 133944,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-retificacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-retificacao.pdf",
+     "createTimestamp": {
+      "date": "2026-07-09 08:41:12.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação 01 - Resultado Final da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 134023,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar.pdf",
+     "createTimestamp": {
+      "date": "2026-07-13 10:25:29.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Convocação de Suplentes 1",
+     "transformations": null
+    },
+    {
+     "id": 134207,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao-complementar.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao-complementar.pdf",
+     "createTimestamp": {
+      "date": "2026-08-11 21:03:46.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação Complementar 1",
+     "transformations": null
+    },
+    {
+     "id": 134210,
+     "name": "edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar-2.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar-2.pdf",
+     "createTimestamp": {
+      "date": "2026-08-11 21:07:28.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação Complementar 1",
+     "transformations": null
+    },
+    {
+     "id": 134484,
+     "name": "edital-60-010-pnab-2025-edital-de-subsidio-retif-05.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-edital-de-subsidio-retif-05.pdf",
+     "createTimestamp": {
+      "date": "2026-09-11 22:04:11.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 05 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 134692,
+     "name": "edital-60-010-pnab-2025-edital-de-subsidio-retif-05-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/248/edital-60-010-pnab-2025-edital-de-subsidio-retif-05-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-09-28 09:02:25.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação de Suplentes 2",
+     "transformations": null
+    },
+    {
+     "id": 134883,
+     "name": "edital-60-009-pnab-2025-premio-culturas-populares-retif-05-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-premio-culturas-populares-retif-05-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-10-07 07:31:28.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação de Suplentes 2",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 246,
+  "name": "EDITAL 60.009/2025 – PRÊMIO CULTURAS POPULARES “MESTRE ZUMBI BAHIA” - PNAB CICLO 2 - 2025/2026",
+  "shortDescription": "O objeto deste Edital é a premiação de agentes culturais que tenham prestado relevante contribuição para a preservação e salvaguarda da capoeira, dos demais segmentos das culturas populares e do patrimônio imaterial de João Pessoa, PB, observadas as categorias descritas no Anexo I do Edital. ",
+  "registrationFrom": {
+   "date": "2026-01-02 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-03-06 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-01-01 10:28:46.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-06-30 18:40:27.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "600000",
+  "files": {
+   "downloads": [
+    {
+     "id": 76371,
+     "name": "edital-60-009-pnab-2025-anexo-iv-declaracao-de-representacao-de-grupo-ou-coletivo-cultural.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-anexo-iv-declaracao-de-representacao-de-grupo-ou-coletivo-cultural.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:33:16.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.009 - PNAB 2025 - ANEXO IV - DECLARAÇÃO DE REPRESENTAÇÃO DE GRUPO OU COLETIVO CULTURAL",
+     "transformations": null
+    },
+    {
+     "id": 76372,
+     "name": "edital-60-009-pnab-2025-anexo-v-termo-de-premiacao-cultural.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-anexo-v-termo-de-premiacao-cultural.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:33:55.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.009 - PNAB 2025 - ANEXO V - TERMO DE PREMIAÇÃO CULTURAL",
+     "transformations": null
+    },
+    {
+     "id": 76373,
+     "name": "edital-60-009-pnab-2025-anexo-vi-declaracao-etnico-racial.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-anexo-vi-declaracao-etnico-racial.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:34:12.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.009 - PNAB 2025 - ANEXO VI - DECLARAÇÃO ETNICO-RACIAL",
+     "transformations": null
+    },
+    {
+     "id": 76374,
+     "name": "edital-60-009-pnab-2025-anexo-vii-declaracao-de-pertencimento-etnico-indigena.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-anexo-vii-declaracao-de-pertencimento-etnico-indigena.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:34:33.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.009 - PNAB 2025 - ANEXO VII - DECLARAÇÃO DE PERTENCIMENTO ETNICO-INDIGENA",
+     "transformations": null
+    },
+    {
+     "id": 76375,
+     "name": "edital-60-009-pnab-2025-anexo-viii-auto-declaracao-de-pessoa-com-deficiencia.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-anexo-viii-auto-declaracao-de-pessoa-com-deficiencia.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:35:01.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.009 - PNAB 2025 - ANEXO VIII - AUTO DECLARAÇÃO DE PESSOA COM DEFICIÊNCIA",
+     "transformations": null
+    },
+    {
+     "id": 76376,
+     "name": "edital-60-009-pnab-2025-anexo-ix-formulario-de-recurso.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-anexo-ix-formulario-de-recurso.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:35:24.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.009 - PNAB 2025 - ANEXO IX - FORMULARIO DE RECURSO",
+     "transformations": null
+    },
+    {
+     "id": 107151,
+     "name": "edital-60-009-pnab-2025-premio-culturas-populares-retif-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-premio-culturas-populares-retif-01.pdf",
+     "createTimestamp": {
+      "date": "2026-02-20 07:38:52.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 126656,
+     "name": "edital-60-009-pnab-2025-premio-culturas-populares-retif-02.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-premio-culturas-populares-retif-02.pdf",
+     "createTimestamp": {
+      "date": "2026-04-10 17:44:40.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 02 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 131824,
+     "name": "edital-60-009-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-04-25 11:06:56.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 132761,
+     "name": "edital-60-009-pnab-2025-premio-culturas-populares-retif-03.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-premio-culturas-populares-retif-03.pdf",
+     "createTimestamp": {
+      "date": "2026-05-15 18:03:39.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 03 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 132762,
+     "name": "edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-05-15 18:04:23.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 132862,
+     "name": "edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-repub.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-repub.pdf",
+     "createTimestamp": {
+      "date": "2026-05-20 18:02:19.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção - Republicado",
+     "transformations": null
+    },
+    {
+     "id": 133419,
+     "name": "edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-republicacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-republicacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-03 13:53:47.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção - Republicação",
+     "transformations": null
+    },
+    {
+     "id": 133475,
+     "name": "edital-60-009-pnab-2025-premio-culturas-populares-retif-04.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-premio-culturas-populares-retif-04.pdf",
+     "createTimestamp": {
+      "date": "2026-06-09 10:26:55.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 04 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 133576,
+     "name": "edital-60-009-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-20 09:25:02.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 133692,
+     "name": "edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-30 18:39:17.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 133849,
+     "name": "edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-republicacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-republicacao.pdf",
+     "createTimestamp": {
+      "date": "2026-07-02 20:41:00.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação - Republicado",
+     "transformations": null
+    },
+    {
+     "id": 134019,
+     "name": "edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar.pdf",
+     "createTimestamp": {
+      "date": "2026-07-13 10:10:00.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Convocação de Suplentes 1",
+     "transformations": null
+    },
+    {
+     "id": 134233,
+     "name": "edital-60-009-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao-complementar.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao-complementar.pdf",
+     "createTimestamp": {
+      "date": "2026-08-11 22:39:11.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação  Complementar 1",
+     "transformations": null
+    },
+    {
+     "id": 134236,
+     "name": "edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar-2.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar-2.pdf",
+     "createTimestamp": {
+      "date": "2026-08-11 22:42:44.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação Complementar 1",
+     "transformations": null
+    },
+    {
+     "id": 134486,
+     "name": "edital-60-009-pnab-2025-premio-culturas-populares-retif-05.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-premio-culturas-populares-retif-05.pdf",
+     "createTimestamp": {
+      "date": "2026-09-11 22:06:02.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 05 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 134690,
+     "name": "edital-60-009-pnab-2025-premio-culturas-populares-retif-05-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/246/edital-60-009-pnab-2025-premio-culturas-populares-retif-05-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-09-28 08:59:05.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação de Suplentes 2",
+     "transformations": null
+    },
+    {
+     "id": 134863,
+     "name": "edital-60-008-pnab-2025-retif-06-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-retif-06-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-10-06 13:35:25.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação de Suplentes 2",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 244,
+  "name": "EDITAL 60.008/2025 - FOMENTO A PROJETOS CULTURAIS - PNAB CICLO 2 - 2025/2026",
+  "shortDescription": "O objeto deste Edital é a seleção de 60 (sessenta) projetos culturais para receberem apoio financeiro nas categorias descritas no Anexo I, com o objetivo de incentivar as diversas formas de manifestações culturais do município de João Pessoa. ",
+  "registrationFrom": {
+   "date": "2026-01-02 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2026-03-06 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2025-12-30 09:27:21.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-05-10 17:44:52.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "1875000",
+  "files": {
+   "downloads": [
+    {
+     "id": 76318,
+     "name": "edital-60-008-anexo-iii-a-equpe.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-anexo-iii-a-equpe.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 12:59:12.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.008 - ANEXO III-A - EQUIPE (MODELO)",
+     "transformations": null
+    },
+    {
+     "id": 76319,
+     "name": "edital-60-008-anexo-iii-b-cronograma.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-anexo-iii-b-cronograma.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 12:59:51.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.008 - ANEXO III-B - CRONOGRAMA (MODELO)",
+     "transformations": null
+    },
+    {
+     "id": 76320,
+     "name": "edital-60-008-anexo-iii-c-planilha-orcamentaria.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-anexo-iii-c-planilha-orcamentaria.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:00:16.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.008 - ANEXO III-C - PLANILHA ORÇAMENTARIA(MODELO)",
+     "transformations": null
+    },
+    {
+     "id": 76321,
+     "name": "edital-60-008-anexo-iv-declaracao-de-representacao-de-grupo-ou-coletivo.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-anexo-iv-declaracao-de-representacao-de-grupo-ou-coletivo.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:01:04.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.008 - ANEXO IV - DECLARAÇÃO DE REPRESENTAÇÃO DE GRUPO OU COLETIVO",
+     "transformations": null
+    },
+    {
+     "id": 76322,
+     "name": "edital-60-008-anexo-v-declaracao-etnico-racial.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-anexo-v-declaracao-etnico-racial.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:01:42.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.008 - ANEXO V - DECLARAÇÃO ETNICO-RACIAL",
+     "transformations": null
+    },
+    {
+     "id": 76323,
+     "name": "edital-60-008-anexo-vi-declaracao-de-pertencimento-etnico-indigena.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-anexo-vi-declaracao-de-pertencimento-etnico-indigena.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:02:07.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.008 - ANEXO VI - DECLARAÇÃO DE PERTENCIMENTO ÉTNICO INDÍGENA",
+     "transformations": null
+    },
+    {
+     "id": 76324,
+     "name": "edital-60-008-anexo-vii-declaracao-pessoa-com-deficiencia.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-anexo-vii-declaracao-pessoa-com-deficiencia.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:02:28.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.008 - ANEXO VII - DECLARAÇÃO PESSOA COM DEFICIÊNCIA",
+     "transformations": null
+    },
+    {
+     "id": 76325,
+     "name": "edital-60-008-anexo-viii-formulario-de-apresentacao-de-recurso.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-anexo-viii-formulario-de-apresentacao-de-recurso.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:02:52.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.008 - ANEXO VIII - FORMULARIO DE APRESENTAÇAO DE RECURSO",
+     "transformations": null
+    },
+    {
+     "id": 76326,
+     "name": "edital-60-008-anexo-x-relatorio-de-objeto-da-execucao-cultural.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-anexo-x-relatorio-de-objeto-da-execucao-cultural.docx",
+     "createTimestamp": {
+      "date": "2026-01-02 13:03:18.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "EDITAL 60.008 - ANEXO X - RELATÓRIO DE OBJETO DA EXECUÇÃO CULTURAL",
+     "transformations": null
+    },
+    {
+     "id": 107147,
+     "name": "edital-60-008-pnab-2025-retificacao-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-retificacao-01.pdf",
+     "createTimestamp": {
+      "date": "2026-02-20 07:35:39.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 126652,
+     "name": "edital-60-008-pnab-2025-retificacao-02.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-retificacao-02.pdf",
+     "createTimestamp": {
+      "date": "2026-04-10 17:40:33.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 02 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 126653,
+     "name": "edital-60-008-pnab-2025-retificacao-03.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-retificacao-03.pdf",
+     "createTimestamp": {
+      "date": "2026-04-10 17:41:14.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 03 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 131789,
+     "name": "edital-60-008-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-04-25 10:54:51.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 132685,
+     "name": "edital-60-008-pnab-2025-retificacao-04.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-retificacao-04.pdf",
+     "createTimestamp": {
+      "date": "2026-05-06 16:10:40.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 04 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 132757,
+     "name": "edital-60-008-pnab-2025-retificacao-05.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-retificacao-05.pdf",
+     "createTimestamp": {
+      "date": "2026-05-15 17:58:19.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 05 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 133291,
+     "name": "edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao.pdf",
+     "createTimestamp": {
+      "date": "2026-05-22 22:19:18.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção",
+     "transformations": null
+    },
+    {
+     "id": 133421,
+     "name": "edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-republicacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-selecao-republicacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-04 18:49:04.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Seleção - Republicação",
+     "transformations": null
+    },
+    {
+     "id": 133574,
+     "name": "edital-60-008-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-20 09:20:34.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 133690,
+     "name": "edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-06-30 18:34:23.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação",
+     "transformations": null
+    },
+    {
+     "id": 134021,
+     "name": "edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar.pdf",
+     "createTimestamp": {
+      "date": "2026-07-13 10:21:39.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Convocação de Suplentes 1",
+     "transformations": null
+    },
+    {
+     "id": 134110,
+     "name": "edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-republicacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-republicacao.pdf",
+     "createTimestamp": {
+      "date": "2026-07-27 09:45:18.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação - Republicação",
+     "transformations": null
+    },
+    {
+     "id": 134211,
+     "name": "edital-60-008-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao-complementar.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-ata-do-resultado-preliminar-da-etapa-de-habilitacao-complementar.pdf",
+     "createTimestamp": {
+      "date": "2026-08-11 21:45:17.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação Complementar 1",
+     "transformations": null
+    },
+    {
+     "id": 134214,
+     "name": "edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar-2.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-ata-do-resultado-final-da-etapa-de-habilitacao-complementar-2.pdf",
+     "createTimestamp": {
+      "date": "2026-08-11 21:48:55.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Etapa de Habilitação Complementar 1",
+     "transformations": null
+    },
+    {
+     "id": 134488,
+     "name": "edital-60-008-pnab-2025-retificacao-06.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-retificacao-06.pdf",
+     "createTimestamp": {
+      "date": "2026-09-11 22:08:00.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 06 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 134687,
+     "name": "edital-60-008-pnab-2025-retif-06-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/244/edital-60-008-pnab-2025-retif-06-resultado-preliminar-da-etapa-de-habilitacao.pdf",
+     "createTimestamp": {
+      "date": "2026-09-28 08:21:57.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Etapa de Habilitação de Suplentes 2",
+     "transformations": null
+    },
+    {
+     "id": 73268,
+     "name": "anexo-iv-recibo-de-premiacao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/242/anexo-iv-recibo-de-premiacao.docx",
+     "createTimestamp": {
+      "date": "2025-12-15 10:35:54.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "RECIBO DE PREMIAÇAO",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 242,
+  "name": "CARNAVAL TRADIÇÃO 2026",
+  "shortDescription": "O objeto deste edital é a premiação de agentes culturais que tenham prestado relevante contribuição para a preservação e salvaguarda das culturas populares e do patrimônio imaterial de João Pessoa, PB, vinculados ao Carnaval Tradição de João Pessoa.",
+  "registrationFrom": {
+   "date": "2025-12-15 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2025-12-26 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2025-12-15 10:14:12.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-01-13 12:51:19.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": {
+   "downloads": [
+    {
+     "id": 73267,
+     "name": "anexo-iii-declaracao-de-representacao-de-grupo-ou-coletivo.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/242/anexo-iii-declaracao-de-representacao-de-grupo-ou-coletivo.docx",
+     "createTimestamp": {
+      "date": "2025-12-15 10:35:37.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "DECLARAÇÃO DE REPRESENTAÇÃO DE GRUPO OU COLETIVO ",
+     "transformations": null
+    },
+    {
+     "id": 69871,
+     "name": "resultado-final-da-analise-de-merito-quadrilhas-juninas-2025.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/206/resultado-final-da-analise-de-merito-quadrilhas-juninas-2025.pdf",
+     "createTimestamp": {
+      "date": "2025-05-29 15:59:51.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Análise de Mérito",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 209,
+  "name": "CREDENCIAMENTO DE CONSULTORIA PLANO MUNICIPAL DE CULTURA",
+  "shortDescription": "O objeto deste edital é o credenciamento de profissionais especializados e/ou com experiência na elaboração de planos de políticas públicas culturais para Elaboração do Plano Municipal de Cultura do município de João Pessoa.",
+  "registrationFrom": {
+   "date": "2025-11-14 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2025-12-26 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2025-11-14 08:31:47.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-02-09 09:51:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "20000",
+  "files": [],
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 206,
+  "name": "Apoio às Quadrilhas Juninas 2025",
+  "shortDescription": "O objeto deste edital é o fomento aos grupos de cultura popular vinculados ao ciclo junino (Quadrilhas Juninas) para participação no São João Multicultural de João Pessoa no ano de 2025.",
+  "registrationFrom": {
+   "date": "2025-05-06 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2025-05-14 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2025-05-06 07:47:39.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2025-11-11 11:59:13.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 1079,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "650000",
+  "files": {
+   "downloads": [
+    {
+     "id": 68750,
+     "name": "edital-fmc-quadrilhas-juninas-2025-anexo-ii.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/206/edital-fmc-quadrilhas-juninas-2025-anexo-ii.docx",
+     "createTimestamp": {
+      "date": "2025-05-06 14:57:24.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo II - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 68751,
+     "name": "edital-fmc-quadrilhas-juninas-2025-anexo-iii.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/206/edital-fmc-quadrilhas-juninas-2025-anexo-iii.docx",
+     "createTimestamp": {
+      "date": "2025-05-06 14:57:39.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo III - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 68752,
+     "name": "edital-fmc-quadrilhas-juninas-2025-anexo-iv.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/206/edital-fmc-quadrilhas-juninas-2025-anexo-iv.docx",
+     "createTimestamp": {
+      "date": "2025-05-06 14:57:51.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo IV - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 68753,
+     "name": "edital-fmc-quadrilhas-juninas-2025-anexo-v.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/206/edital-fmc-quadrilhas-juninas-2025-anexo-v.docx",
+     "createTimestamp": {
+      "date": "2025-05-06 14:58:02.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo V - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 68754,
+     "name": "edital-fmc-quadrilhas-juninas-2025-anexo-vii.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/206/edital-fmc-quadrilhas-juninas-2025-anexo-vii.docx",
+     "createTimestamp": {
+      "date": "2025-05-06 14:58:14.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Anexo VII - Modelo Editável",
+     "transformations": null
+    },
+    {
+     "id": 69867,
+     "name": "resultado-preliminar-da-analise-documental-quadrilhas-juninas-2025.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/206/resultado-preliminar-da-analise-documental-quadrilhas-juninas-2025.pdf",
+     "createTimestamp": {
+      "date": "2025-05-29 15:57:41.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Análise Documental",
+     "transformations": null
+    },
+    {
+     "id": 69869,
+     "name": "resultado-final-da-analise-documental-quadrilhas-juninas-2025.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/206/resultado-final-da-analise-documental-quadrilhas-juninas-2025.pdf",
+     "createTimestamp": {
+      "date": "2025-05-29 15:58:58.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Análise Documental",
+     "transformations": null
+    },
+    {
+     "id": 68531,
+     "name": "paixao-nos-bairros-2025-resultado-preliminar-da-analise-de-merito-retificacao-1.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/203/paixao-nos-bairros-2025-resultado-preliminar-da-analise-de-merito-retificacao-1.pdf",
+     "createTimestamp": {
+      "date": "2025-03-27 17:24:09.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Análise de Mérito - Retificação",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 203,
+  "name": "PRÊMIO “PAIXÃO DE CRISTO NOS BAIRROS – 2025”",
+  "shortDescription": "O objeto deste Edital é a premiação de dez propostas de montagem de espetáculos cênicos que serão apresentados nos bairros de João Pessoa, durante a Semana Santa, com o objetivo de incentivar a cultura nas comunidades, a promoção da melhoria e manutenção dos espetáculos, o fortalecimento do turismo interno e consequentemente, a geração de trabalho e renda, impulsionando a economia local.",
+  "registrationFrom": {
+   "date": "2025-03-01 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2025-03-11 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2025-02-28 17:08:50.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2025-03-27 10:12:49.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": {
+   "downloads": [
+    {
+     "id": 68476,
+     "name": "edital-2025-paixao-de-cristo-nos-bairros-retificacao-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/203/edital-2025-paixao-de-cristo-nos-bairros-retificacao-01.pdf",
+     "createTimestamp": {
+      "date": "2025-03-26 19:48:54.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 68479,
+     "name": "paixao-nos-bairros-2025-resultado-da-preliminar-da-analise-documental.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/203/paixao-nos-bairros-2025-resultado-da-preliminar-da-analise-documental.pdf",
+     "createTimestamp": {
+      "date": "2025-03-26 19:53:00.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Análise Documental",
+     "transformations": null
+    },
+    {
+     "id": 68481,
+     "name": "paixao-nos-bairros-2025-resultado-final-da-analise-documental.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/203/paixao-nos-bairros-2025-resultado-final-da-analise-documental.pdf",
+     "createTimestamp": {
+      "date": "2025-03-26 19:54:19.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Análise Documental",
+     "transformations": null
+    },
+    {
+     "id": 68483,
+     "name": "paixao-nos-bairros-2025-resultado-preliminar-da-analise-de-merito-republicacao.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/203/paixao-nos-bairros-2025-resultado-preliminar-da-analise-de-merito-republicacao.pdf",
+     "createTimestamp": {
+      "date": "2025-03-26 19:59:08.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Análise de Mérito",
+     "transformations": null
+    },
+    {
+     "id": 68493,
+     "name": "audicao-resultado-final.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/201/audicao-resultado-final.pdf",
+     "createTimestamp": {
+      "date": "2025-03-26 20:10:52.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Audição",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 201,
+  "name": "AUDIÇÃO PARA PAIXÃO DE CRISTO 2025",
+  "shortDescription": "O objeto desta Chamada Pública é a realização de audição destinada à seleção de atores, atrizes e figurantes para composição do elenco para a montagem do espetáculo “Paixão de Cristo” no ano de 2025, produzida pela Fundação Cultural de João Pessoa - Funjope.",
+  "registrationFrom": {
+   "date": "2025-03-01 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2025-03-11 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2025-02-28 16:01:07.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2025-03-12 09:46:37.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": {
+   "downloads": [
+    {
+     "id": 68487,
+     "name": "edital-chamada-publica-paixao-2025-retificacao-n-01.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/201/edital-chamada-publica-paixao-2025-retificacao-n-01.pdf",
+     "createTimestamp": {
+      "date": "2025-03-26 20:05:50.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Retificação nº 01 ao Edital",
+     "transformations": null
+    },
+    {
+     "id": 68489,
+     "name": "audicao-resultado-preliminar-da-analise-documental.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/201/audicao-resultado-preliminar-da-analise-documental.pdf",
+     "createTimestamp": {
+      "date": "2025-03-26 20:07:43.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Preliminar da Análise Documental",
+     "transformations": null
+    },
+    {
+     "id": 68491,
+     "name": "audicao-resultado-final-da-analise-documental.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/201/audicao-resultado-final-da-analise-documental.pdf",
+     "createTimestamp": {
+      "date": "2025-03-26 20:09:31.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Análise Documental",
+     "transformations": null
+    },
+    {
+     "id": 68493,
+     "name": "audicao-resultado-final.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/201/audicao-resultado-final.pdf",
+     "createTimestamp": {
+      "date": "2025-03-26 20:10:52.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "Resultado Final da Audição",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 199,
+  "name": "Bloco só tem R$10",
+  "shortDescription": "Estamos felizes em convidar a todos para participar de nosso 2 ano de bloco.",
+  "registrationFrom": {
+   "date": "2025-01-20 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2025-02-17 20:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2025-01-17 10:25:47.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2025-04-26 20:14:30.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 3548,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 3548,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ }
+]

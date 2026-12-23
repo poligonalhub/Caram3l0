@@ -1,0 +1,339 @@
+[
+ {
+  "id": 292,
+  "name": "Edital 60.014/2026 - Edital Walfredo Rodriguez de Fomento ao Audiovisual 2026/2027",
+  "shortDescription": "O Edital “Walfredo Rodriguez” de Fomento ao Audiovisual tem por objeto a seleção de projetos nos eixos de Desenvolvimento de Roteiro para Longa-metragem de Ficção ou Animação, Produção de Curta-metragem (Realizador Experiente e Novo Realizador) e Formação de Profissionais do Audiovisual",
+  "registrationFrom": {
+   "date": "2026-11-18 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "registrationTo": {
+   "date": "2027-01-04 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "createTimestamp": {
+   "date": "2026-11-17 12:05:45.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "updateTimestamp": {
+   "date": "2026-12-01 14:02:13.000000",
+   "timezone_type": 3,
+   "timezone": "America/Recife"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 2888,
+   "name": "Fundação Cultural de João Pessoa - Funjope",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "totalResource": "1275000",
+  "files": {
+   "downloads": [
+    {
+     "id": 136479,
+     "name": "anexo-i-documentos-para-inscricao-na-linha-desenvolvimento-pessoa-juridica.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-i-documentos-para-inscricao-na-linha-desenvolvimento-pessoa-juridica.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:45:51.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO I - DESENVOLVIMENTO PJ - DOCUMENTOS PARA INSCRIÇÃO",
+     "transformations": null
+    },
+    {
+     "id": 136480,
+     "name": "anexo-i-documentos-para-inscricao-na-linha-formacao-pessoa-fisica.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-i-documentos-para-inscricao-na-linha-formacao-pessoa-fisica.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:46:58.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO I - FORMAÇÃO PF - DOCUMENTOS PARA INSCRIÇÃO",
+     "transformations": null
+    },
+    {
+     "id": 136481,
+     "name": "anexo-i-documentos-para-inscricao-na-linha-producao-curta-metragem-novo-realizador-pessoa-fisica.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-i-documentos-para-inscricao-na-linha-producao-curta-metragem-novo-realizador-pessoa-fisica.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:47:38.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO I - PRODUÇÃO PF NOVO REALIZADOR - DOCUMENTOS PARA INSCRIÇÃO",
+     "transformations": null
+    },
+    {
+     "id": 136483,
+     "name": "anexo-ii-documentos-para-inscricao-na-linha-producao-curta-metragem-experiente-ou-novo-realizador-pessoa-juridica.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-ii-documentos-para-inscricao-na-linha-producao-curta-metragem-experiente-ou-novo-realizador-pessoa-juridica.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:50:18.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO II - PRODUÇÃO PJ - DOCUMENTOS PARA INSCRIÇÃO (NOVO REALIZADOR OU EXPERIENTE)",
+     "transformations": null
+    },
+    {
+     "id": 136484,
+     "name": "anexo-ii-curriculos-linha-desenvolvimento.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-ii-curriculos-linha-desenvolvimento.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:50:58.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO II - DESENVOLVIMENTO - CURRÍCULOS",
+     "transformations": null
+    },
+    {
+     "id": 136485,
+     "name": "anexo-ii-curriculos-linha-formacao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-ii-curriculos-linha-formacao.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:51:11.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO II - FORMAÇÃO - CURRÍCULOS",
+     "transformations": null
+    },
+    {
+     "id": 136486,
+     "name": "anexo-iii-curriculos-linha-producao-curta-metragem-experiente-ou-novo-realizador.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iii-curriculos-linha-producao-curta-metragem-experiente-ou-novo-realizador.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:52:26.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO III - PRODUÇÃO- CURRÍCULOS",
+     "transformations": null
+    },
+    {
+     "id": 136487,
+     "name": "anexo-iii-carta-s-de-anuencia-assinada-s-do-s-profissional-is-na-linha-desenvolvimento-pessoa-juridica.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iii-carta-s-de-anuencia-assinada-s-do-s-profissional-is-na-linha-desenvolvimento-pessoa-juridica.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:53:50.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO III - DESENVOLVIMENTO - CARTA DE ANUENCIA",
+     "transformations": null
+    },
+    {
+     "id": 136488,
+     "name": "anexo-iii-declaracao-de-residencia-por-terceiro-linha-formacao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iii-declaracao-de-residencia-por-terceiro-linha-formacao.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:54:48.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO III - FORMAÇÃO - DECLARAÇÃO DE RESIDENCIA POR TERCEIRO",
+     "transformations": null
+    },
+    {
+     "id": 136489,
+     "name": "anexo-iv-planilha-orcamentaria-linha-desenvolvimento.xlsx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iv-planilha-orcamentaria-linha-desenvolvimento.xlsx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:55:27.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO IV - DESENVOLVIMENTO - PLANILHA ORÇAMENTÁRIA",
+     "transformations": null
+    },
+    {
+     "id": 136490,
+     "name": "anexo-iv-planilha-orcamentaria-linha-formacao.xlsx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iv-planilha-orcamentaria-linha-formacao.xlsx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:55:54.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO IV - FORMAÇÃO - PLANILHA ORÇAMENTÁRIA",
+     "transformations": null
+    },
+    {
+     "id": 136491,
+     "name": "anexo-iv-plano-de-trabalho-eixo-producao.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-iv-plano-de-trabalho-eixo-producao.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:56:50.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO IV - PRODUÇÃO - PLANO DE TRABALHO",
+     "transformations": null
+    },
+    {
+     "id": 136492,
+     "name": "anexo-v-plano-de-trabalho-linha-desenvolvimento.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-v-plano-de-trabalho-linha-desenvolvimento.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:57:46.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO V - DESENVOLVIMENTO - PLANO DE TRABALHO",
+     "transformations": null
+    },
+    {
+     "id": 136493,
+     "name": "anexo-v-declaracao-de-residencia-por-terceiro-linha-producao-curta-metragem.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-v-declaracao-de-residencia-por-terceiro-linha-producao-curta-metragem.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 20:59:28.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO V - PRODUÇÃO - DECLARAÇÃO DE RESIDÊNCIA POR TERCEIRO",
+     "transformations": null
+    },
+    {
+     "id": 136494,
+     "name": "anexo-vi-declaracao-de-residencia-por-terceiro-na-linha-desenvolvimento.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-vi-declaracao-de-residencia-por-terceiro-na-linha-desenvolvimento.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:00:10.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VI - DESENVOLVIMENTO - DECLARAÇÃO DE RESIDÊNCIA POR TERCEIRO",
+     "transformations": null
+    },
+    {
+     "id": 136496,
+     "name": "anexo-viii-carta-s-de-anuencia-assinada-s-do-s-profissional-is-pessoa-juridica-linha-producao-curta-metragem.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-viii-carta-s-de-anuencia-assinada-s-do-s-profissional-is-pessoa-juridica-linha-producao-curta-metragem.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:02:19.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VIII - PRODUÇÃO PJ- CARTA DE ANUÊNCIA",
+     "transformations": null
+    },
+    {
+     "id": 136497,
+     "name": "anexo-vii-declaracao-de-aliquota-do-iss-ou-simples-nacional-na-linha-desenvolvimento.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-vii-declaracao-de-aliquota-do-iss-ou-simples-nacional-na-linha-desenvolvimento.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:03:45.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VII - DESENVOLVIMENTO - DECLARAÇÃO DO ISS OU SIMPLES NACIONAL",
+     "transformations": null
+    },
+    {
+     "id": 136499,
+     "name": "anexo-viii-declaracao-de-que-nao-emprega-menor-na-linha-desenvolvimento.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-viii-declaracao-de-que-nao-emprega-menor-na-linha-desenvolvimento.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:06:05.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VIII - DESENVOLVIMENTO - DECLARAÇÃO DE QUE NÃO EMPREGA MENOR",
+     "transformations": null
+    },
+    {
+     "id": 136500,
+     "name": "anexo-ix-declaracao-de-aliquota-do-iss-ou-simples-nacional-linha-producao-curta-metragem.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-ix-declaracao-de-aliquota-do-iss-ou-simples-nacional-linha-producao-curta-metragem.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:08:06.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO IX - PRODUÇÃO - DECLARAÇÃO DE ALIQUOTA DO SS OU SIMPLES NACIONAL",
+     "transformations": null
+    },
+    {
+     "id": 136501,
+     "name": "anexo-x-declaracao-de-que-nao-emprega-menor-linha-producao-curta-metragem.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-x-declaracao-de-que-nao-emprega-menor-linha-producao-curta-metragem.docx",
+     "createTimestamp": {
+      "date": "2026-11-30 21:09:22.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO X - PRODUÇÃO - DECLARAÇÃO DE QUE NÃO EMPREGA MENOR",
+     "transformations": null
+    },
+    {
+     "id": 136817,
+     "name": "anexo-vii-producao-planilha-orcamentaria.xls",
+     "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-vii-producao-planilha-orcamentaria.xls",
+     "createTimestamp": {
+      "date": "2026-12-14 12:00:40.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VII - PRODUÇÃO - PLANILHA ORÇAMENTÁRIA",
+     "transformations": null
+    },
+    {
+     "id": 137002,
+     "name": "anexo-vi-carta-s-de-anuencia-assinada-s-do-s-profissional-is-pessoa-fisica-linha-producao-curta-metragem.docx",
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "url": "https://jpcultura.joaopessoa.pb.gov.br/files/opportunity/292/anexo-vi-carta-s-de-anuencia-assinada-s-do-s-profissional-is-pessoa-fisica-linha-producao-curta-metragem.docx",
+     "createTimestamp": {
+      "date": "2026-12-23 10:17:41.000000",
+      "timezone_type": 3,
+      "timezone": "America/Recife"
+     },
+     "description": "ANEXO VI - PRODUÇÃO PF - CARTA DE ANUÊNCIA",
+     "transformations": null
+    }
+   ]
+  },
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ }
+]

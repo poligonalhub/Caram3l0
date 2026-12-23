@@ -1,0 +1,851 @@
+[
+ {
+  "id": 6145,
+  "name": "Corre palmares ",
+  "shortDescription": "Corre palmares é um projeto feito por pessoas pretas para o povo preto ,com objetivo de motivar a prática esporte aceleração da beleza representatividade .Ter o nosso povo como protagonista ,onde ele pode se expressar através de falas ,danças ligados a sua cultura.\n",
+  "registrationFrom": {
+   "date": "2025-09-23 15:35:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-09-23 15:28:30.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-09-23 15:59:18.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 208959,
+   "name": "Corre Palmares Interior ",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 13609220,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6037,
+  "name": "Cursos no Audiovisual",
+  "shortDescription": "Lista de Cursos no Audiovisual",
+  "registrationFrom": {
+   "date": "2025-09-01 09:52:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2052-09-19 09:52:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-09-13 09:51:44.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-09-13 09:55:07.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 15513672,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15513672,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6039,
+  "name": "Feiras no Audiovisual",
+  "shortDescription": "Lista de Feiras no Audiovisual\n",
+  "registrationFrom": {
+   "date": "2025-09-01 09:52:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2052-09-19 09:52:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-09-13 09:51:44.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-09-13 10:03:08.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 15513672,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 15513672,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5993,
+  "name": "Cadastro dos Artistas da Dança de Macarani (BA)",
+  "shortDescription": "Cadastro dos Artistas da Dança",
+  "registrationFrom": {
+   "date": "2025-08-27 09:36:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2030-08-01 09:36:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-08-26 09:35:50.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-08-26 09:39:11.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 102670,
+   "name": "Ana Carmen Dance Studio",
+   "@entityType": "space"
+  },
+  "owner": {
+   "id": 14224123,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5991,
+  "name": "Cadastro dos Artistas da Cultura Audiovisual de Macarani (BA)",
+  "shortDescription": "Cadastro de todos os artistas vinculados ao setor audiovisual de Macarani (BA)",
+  "registrationFrom": {
+   "date": "2025-08-30 09:05:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-08-26 09:04:46.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-08-26 09:05:42.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 14224123,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 14224123,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5935,
+  "name": "Cadastro de Gestores Públicos Municipais de Cultura da RECIP",
+  "shortDescription": "Rede de Cultura do Interior do Paraná - RECIP",
+  "registrationFrom": {
+   "date": "2025-08-15 08:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2028-12-31 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-08-08 17:12:56.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-08-25 08:33:39.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física"
+  ],
+  "ownerEntity": {
+   "id": 102566,
+   "name": "Rede Estadual de Gestores de Cultura do Paraná - RECIP",
+   "@entityType": "space"
+  },
+  "owner": {
+   "id": 2675227,
+   "type": {
+    "id": 2,
+    "name": "Coletivo"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5843,
+  "name": "HIP HOP LAB",
+  "shortDescription": "A proposta \"HIP HOP LAB – Frequência da Rua\" visa promover ações formativas e educativas de cultura urbana voltadas a jovens das periferias de Goiânia e Aparecida de Goiânia. Com foco em Empreendimentos de Ações Educacionais e Culturais, conforme o enquadramento no artigo 18 da Lei nº 8.313/1991, o projeto oferece oficinas gratuitas e acessíveis, atividades de capacitação e vivências artísticas.",
+  "registrationFrom": {
+   "date": "2025-06-01 13:24:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-06-01 13:24:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-06-23 12:57:10.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-06-23 13:24:59.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "MEI",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 93512,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 93512,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5786,
+  "name": "Amigos,Empresas, Firmas,qualquer tipo de instituição,que queiram nos apoiar em patrocínio cultural por favor entre em contato pelo e-mail [e-mail] ",
+  "shortDescription": "Venha nos ajudar a desenvolver projetos culturais em comunidades,praças, instituições, queremos aplicar a cultura em todos os ângulos participe.",
+  "registrationFrom": {
+   "date": "2025-06-01 03:35:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-05-31 03:33:56.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-08-03 05:52:59.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "Coletivo"
+  ],
+  "ownerEntity": {
+   "id": 10635,
+   "name": "Projeto nas comunidades ",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 1003651,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "totalResource": "2000",
+  "files": {
+   "downloads": [
+    {
+     "id": 10449258,
+     "name": "espaco-do-gestor.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/5388/espaco-do-gestor.pdf",
+     "createTimestamp": {
+      "date": "2025-09-11 12:11:00.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Espaço do gestor",
+     "transformations": null
+    }
+   ]
+  },
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5706,
+  "name": "A desFrutada #05 - quem tem medo da cultura woke?.",
+  "shortDescription": "\"Corporeando\" é uma crônica poderosa e poética que mergulha nas memórias, nos corpos e nas resistências de cinco mulheres com um nome em comum: Maria. Maria das Dores, Maria do Livramento, Maria do Socorro, Maria Esperança e Mariana — esta última, uma encantada da Amazónia — são as protagonistas de uma narrativa que entrelaça ancestralidade, espiritualidade e luta.\n ",
+  "registrationFrom": {
+   "date": "2025-04-30 11:53:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-04-15 11:15:47.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-04-15 11:54:48.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 9140380,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 9140380,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10267659,
+     "name": "cronica-corporenado-para-roselene-aires.doc",
+     "mimeType": "application/msword",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/5706/cronica-corporenado-para-roselene-aires.doc",
+     "createTimestamp": {
+      "date": "2025-04-15 11:26:06.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": null,
+     "transformations": null
+    },
+    {
+     "id": 10238143,
+     "name": "cultura-viva-minuta-2024-edital-de-selecao-padrao-e-anexos-tcc-pontoes-de-cultura-2.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/5442/cultura-viva-minuta-2024-edital-de-selecao-padrao-e-anexos-tcc-pontoes-de-cultura-2.pdf",
+     "createTimestamp": {
+      "date": "2025-03-18 15:31:28.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "CULT. TRADICIONAIS E POPULARES_MINUTA 2024 - EDITAL DE SELEÇÃO PADRÃO E ANEXOS CTP - PRÊMIO AGENTES CULTURAIS TRADIC. E POPULARES_PNAB",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5691,
+  "name": "Assssoria Gratuita individual e Municipal",
+  "shortDescription": "Os inscritos neste edital irão passar por um sorteio onde o premiado receberá assessoria completa para projetos de lei com consultoria e mentoria, tudo de forma gratuita para captarem recursos a seus projetos. Lei Audir Blanc, Lei Paulo Gustavo, Lei Rouanet, PENAB, FIA, CEMIG, CBMM, e vários outros.",
+  "registrationFrom": {
+   "date": "2025-04-12 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-04-12 02:31:23.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-08-11 21:45:01.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 100693,
+   "name": "Agência Itapecuruense de Artes e Cultura",
+   "@entityType": "space"
+  },
+  "owner": {
+   "id": 269282,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "totalResource": "0",
+  "files": [],
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5542,
+  "name": "Acrobacias Aéreas em Tecido Liso e Lira",
+  "shortDescription": "Aulas no Ponto de Cultura Circo Navegador, em São Sebastião-SP. Para mais informações, entre em contato pelo WhatsApp [telefone].",
+  "registrationFrom": {
+   "date": "2025-01-01 06:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-02-21 13:18:11.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-02-21 13:40:01.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 3559760,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 3559760,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5442,
+  "name": "FICHA DE AVALIAÇÃO - EDITAIS PNAB / CIDADANIA E DIVERSIDADE CULTURAL",
+  "shortDescription": "ESTA FICHA TEM O OBJETIVO DE AVALIAR EDITAL DE SELEÇÃO DA POLÍTICA NACIONAL ALDIR BLANC (PNAB) PARA PROMOÇÃO DA POLÍTICA NACIONAL DE CULTURA VIVA, DAS CULTURAS TRADICIONAIS E POPULARES E DA DIVERSIDADE CULTURAL BRASILEIRA, TENDO COMO REFERÊNCIA AS MINUTAS PADRONIZADAS DA SECRETARIA DE CIDADANIA E DIVERSIDADE CULTURAL DO MINISTÉRIO DA CULTURA (SCDC/MINC) - ANEXADAS ABAIXO.\n\n",
+  "registrationFrom": {
+   "date": "2025-03-26 12:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2026-12-31 23:59:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2025-01-23 19:27:03.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-02-05 17:35:51.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 242738,
+   "name": "Secretaria de Cidadania e Diversidade Cultural SCDC",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 242738,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": {
+   "downloads": [
+    {
+     "id": 10238137,
+     "name": "cultura-viva-minuta-2024-edital-de-selecao-padrao-e-anexos-premio-pontos-de-cultura.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/5442/cultura-viva-minuta-2024-edital-de-selecao-padrao-e-anexos-premio-pontos-de-cultura.pdf",
+     "createTimestamp": {
+      "date": "2025-03-18 15:27:09.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "CULTURA VIVA_MINUTA 2024 - EDITAL DE SELEÇÃO PADRÃO E ANEXOS - PRÊMIO PONTOS DE CULTURA",
+     "transformations": null
+    },
+    {
+     "id": 10238139,
+     "name": "cultura-viva-minuta-2024-edital-de-selecao-padrao-e-anexos-tcc-pontos-de-cultura.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/5442/cultura-viva-minuta-2024-edital-de-selecao-padrao-e-anexos-tcc-pontos-de-cultura.pdf",
+     "createTimestamp": {
+      "date": "2025-03-18 15:28:08.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "CULTURA VIVA_MINUTA 2024 - EDITAL DE SELEÇÃO PADRÃO E ANEXOS - TCC PONTOS DE CULTURA",
+     "transformations": null
+    },
+    {
+     "id": 10238142,
+     "name": "cultura-viva-minuta-2024-edital-de-selecao-padrao-e-anexos-tcc-pontoes-de-cultura.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/5442/cultura-viva-minuta-2024-edital-de-selecao-padrao-e-anexos-tcc-pontoes-de-cultura.pdf",
+     "createTimestamp": {
+      "date": "2025-03-18 15:29:01.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "CULTURA VIVA_MINUTA 2024 - EDITAL DE SELEÇÃO PADRÃO E ANEXOS - TCC PONTÕES DE CULTURA",
+     "transformations": null
+    },
+    {
+     "id": 10238143,
+     "name": "cultura-viva-minuta-2024-edital-de-selecao-padrao-e-anexos-tcc-pontoes-de-cultura-2.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/5442/cultura-viva-minuta-2024-edital-de-selecao-padrao-e-anexos-tcc-pontoes-de-cultura-2.pdf",
+     "createTimestamp": {
+      "date": "2025-03-18 15:31:28.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "CULT. TRADICIONAIS E POPULARES_MINUTA 2024 - EDITAL DE SELEÇÃO PADRÃO E ANEXOS CTP - PRÊMIO AGENTES CULTURAIS TRADIC. E POPULARES_PNAB",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5388,
+  "name": "Importação de Certificados por Editais",
+  "shortDescription": "Importação de Certificados por Editais",
+  "registrationFrom": {
+   "date": "2024-12-01 00:19:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2100-01-01 00:19:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2024-12-14 00:18:16.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-08-14 21:25:02.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [],
+  "ownerEntity": {
+   "id": 10342,
+   "name": "Cadastro Nacional Cultura Viva",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 1,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": {
+   "downloads": [
+    {
+     "id": 10449258,
+     "name": "espaco-do-gestor.pdf",
+     "mimeType": "application/pdf",
+     "url": "https://mapa.cultura.gov.br/files/opportunity/5388/espaco-do-gestor.pdf",
+     "createTimestamp": {
+      "date": "2025-09-11 12:11:00.000000",
+      "timezone_type": 3,
+      "timezone": "Etc/GMT+3"
+     },
+     "description": "Espaço do gestor",
+     "transformations": null
+    }
+   ]
+  },
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5386,
+  "name": "Cadastro Nacional de Pontos e Pontões de Cultura",
+  "shortDescription": "Cadastro Nacional de Pontos e Pontões de Cultura",
+  "registrationFrom": {
+   "date": "2024-12-01 23:40:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2100-10-10 23:41:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2024-12-13 23:40:25.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-08-26 15:29:33.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Jurídica",
+   "Coletivo"
+  ],
+  "ownerEntity": {
+   "id": 10342,
+   "name": "Cadastro Nacional Cultura Viva",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 1,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 6662,
+  "name": "Chamada Contínua de Apoio ao Desenvolvimento de Projetos Culturais em Mato Grosso",
+  "shortDescription": "A ARTEM está com inscrições abertas no Mapa da Cultura para receber propostas de artistas e produtores culturais Mato-Grossense que desejam desenvolver projetos socioculturais, em Mato Grosso. Oferecemos suporte técnico e criativo para transformar ideias em projetos robustos e alinhados com os critérios do edital. Inscreva sua proposta e conte com nosso apoio!",
+  "registrationFrom": {
+   "date": "2026-11-25 07:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2027-12-25 18:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2024-11-22 12:26:38.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2026-11-25 15:15:10.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "MEI",
+   "Coletivo",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 262811,
+   "name": "[agente]",
+   "@entityType": "agent"
+  },
+  "owner": {
+   "id": 262811,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "files": [],
+  "totalResource": null,
+  "isContinuousFlow": null,
+  "@entityType": "opportunity"
+ },
+ {
+  "id": 5181,
+  "name": "Edital Nº 08/2024 LabCD/UFPR Credenciamento de Ministrantes para Oficinas na área da Cultura Digital ",
+  "shortDescription": "Você interessado (a) por Cultura Digital, vem fazer parte do Laboratório de Cultura Digital da UFPR!\n\nO seguinte credenciamento tem o objetivo de formar um banco de talentos que irá propor e ministrar oficinas e cursos pelo Laboratório de Cultura Digital da UFPR e do Ministério da Cultura (LabCD). Sendo assim, a inscrição é para duas formas diferentes de contratação:\n\n",
+  "registrationFrom": {
+   "date": "2024-10-04 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "registrationTo": {
+   "date": "2111-01-01 00:00:00.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "createTimestamp": {
+   "date": "2024-10-22 12:48:56.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "updateTimestamp": {
+   "date": "2025-06-26 11:51:35.000000",
+   "timezone_type": 3,
+   "timezone": "Etc/GMT+3"
+  },
+  "status": 1,
+  "registrationProponentTypes": [
+   "Pessoa Física",
+   "Pessoa Jurídica"
+  ],
+  "ownerEntity": {
+   "id": 10160,
+   "name": "Laboratório de Cultura Digital da UFPR",
+   "@entityType": "project"
+  },
+  "owner": {
+   "id": 1003100,
+   "type": {
+    "id": 1,
+    "name": "Individual"
+   },
+   "@entityType": "agent"
+  },
+  "isContinuousFlow": true,
+  "files": [],
+  "totalResource": null,
+  "@entityType": "opportunity"
+ }
+]
