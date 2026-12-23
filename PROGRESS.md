@@ -29,6 +29,7 @@
 - **Notas**:
   - A coleta traz também os vencidos, marcados com `prazo_vencido`, porque o JP Cultura costuma ter poucos abertos. Assim, zero itens indica problema.
   - Em alguns cadastros antigos, a plataforma informa uma pessoa ou um programa no lugar do órgão. A curadoria (04) precisa corrigir isso antes de publicar, para não expor nome de pessoa no JSON.
+  - `.npmrc` desliga scripts de instalação: sem isso, `npm ci` tentava compilar o `better-sqlite3` e falhava em máquina sem compilador.
   - Mudança em item publicado ou rejeitado ainda não é tratada: é o ticket 07. Download de PDF também.
   - O cliente HTTP confere o IP antes de conectar, mas não fixa o endereço resolvido. Há uma brecha teórica de DNS rebinding, documentada em `src/http/client.ts`.
 - **Pendências**: ✋ comparar título, prazo e quantidade de arquivos destes 5 itens com o site. Os tickets 04 a 11 dependem disso.
