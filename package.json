@@ -1,3 +1,21 @@
-# caram3lo
-![Caram3loV1](\assets\caramelov1.png)
-Caram3lo fareja a internet em busca de fontes de financiamento para projetos culturais.
+{
+  "name": "caram3l0",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Encontra, organiza e avisa sobre editais culturais, com foco em João Pessoa e no Norte-Nordeste.",
+  "license": "CC-BY-NC-SA-4.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "gate": "node scripts/gate.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

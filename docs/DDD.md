@@ -73,3 +73,19 @@ Este documento registra cronologicamente as decisões arquiteturais, técnicas e
 * **Consequências**:
   * Nenhuma funcionalidade é implementada sem especificação prévia (`spec.md`, `design.md`, `tasks.md`).
   * Falha em um scraper isolado não compromete os demais scrapers nem os motores de notificação e persistência.
+
+---
+
+### ADR-006: Escopo e Regras Operacionais da v1
+
+* **Data**: 23/12/2026
+* **Status**: Aprovado
+* **Contexto**: O plano da v1 (`27/caramelo-tickets/PLANO.md`) diverge em alguns pontos dos ADRs anteriores, do README e das `specs/`. Onde houver divergência, vale o plano.
+* **Decisão**:
+  1. **Sem ORM**: SQLite acessado com `better-sqlite3` e SQL parametrizado. Substitui a menção a Prisma/Kysely do ADR-002.
+  2. **WhatsApp fora da v1**: os canais são Discord e o `opportunities.json` do site. Adia o item 2 do ADR-003.
+  3. **Ciclo de 6 horas** para a coleta, no lugar do ciclo de 1 hora. Substitui os "cron jobs horários" do ADR-005.
+  4. **Curadoria antes de publicar**: todo item coletado entra como `revisar`; só uma pessoa publica ou rejeita.
+* **Consequências**:
+  * Menos dependências e menos carga sobre os sites consultados.
+  * Um edital só é divulgado depois da revisão humana, o que exige alguém responsável pela curadoria.
