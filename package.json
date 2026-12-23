@@ -11,11 +11,18 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "gate": "node scripts/gate.js"
+    "gate": "node scripts/gate.js",
+    "ingest": "node --env-file-if-exists=.env src/cli/ingest.ts",
+    "curate": "node --env-file-if-exists=.env src/cli/curate.ts",
+    "smoke": "node --env-file-if-exists=.env src/cli/smoke.ts"
   },
   "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
     "@types/node": "^24.19.5",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0"
   }
 }

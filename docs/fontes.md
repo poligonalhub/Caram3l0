@@ -2,14 +2,14 @@
 
 Só registra o que foi observado em respostas reais. As fixtures estão em `test/fixtures/<fonte>/`.
 
-**Recomendação, à espera de confirmação humana (✋ ticket 02):**
+**Fontes da v1, confirmadas por João Mário em 23/12/2026 (✋ ticket 02):**
 
 1. **JP Cultura** como primeira fonte (ticket 03): API estruturada e só com editais do município.
 2. **Mapa da Cultura** como segunda (ticket 06): mesma API, mas a maior parte do que está aberto não é edital. Precisa de filtro.
 3. **Funjope** como terceira (ticket 09): são notícias, não editais estruturados, mas anuncia seleções que não estão no JP Cultura.
 4. **SECULT-PB** fora da v1, enquanto o site bloquear acesso automatizado.
 
-O ticket 03 sugere começar pelo Mapa da Cultura "ou a fonte aprovada no 02". A recomendação troca essa ordem.
+O ticket 03 sugeria começar pelo Mapa da Cultura "ou a fonte aprovada no 02"; a fonte aprovada para começar é o JP Cultura.
 
 ## JP Cultura
 
